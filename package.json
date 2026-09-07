@@ -1,0 +1,28 @@
+{
+  "name": "proloq",
+  "version": "0.1.0",
+  "description": "Distill any website into a Prolog fact base, compile to pixel-rigorous UI tests.",
+  "type": "module",
+  "bin": {
+    "proloq": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "proloq": "node dist/cli.js",
+    "test": "node --test dist/**/*.test.js",
+    "distill": "node dist/cli.js",
+    "watch": "tsc -p tsconfig.json --watch"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
