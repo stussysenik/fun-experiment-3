@@ -38,6 +38,12 @@ export interface CapturedElement {
   disabled: boolean;
   /** Interactive state for elements that control UI visibility/state. */
   state?: ElementState;
+  /**
+   * True when the element is hidden ONLY via opacity:0 (not display:none).
+   * Playwright considers opacity:0 elements as "visible" (they occupy layout),
+   * so we must assert opacity via styles, not toBeVisible.
+   */
+  hiddenByOpacity?: boolean;
 }
 
 /**
@@ -225,9 +231,11 @@ const EXTRACT_JS = String.raw`
       const descendants = walk(child);
       if (isEmpty) { nodes.push(...descendants); continue; }
 
+      const hiddenByOpacity = cs.opacity === "0" && cs.display !== "none" && cs.visibility !== "hidden";
       nodes.push({
         tag: child.tagName.toLowerCase(),
         role, name, text, box, styles, visible, disabled, state,
+        hiddenByOpacity: hiddenByOpacity || undefined,
         children: descendants,
       });
     }
@@ -260,6 +268,7 @@ interface BrowserNode {
   visible: boolean;
   disabled: boolean;
   state?: ElementState;
+  hiddenByOpacity?: boolean;
   children: BrowserNode[];
 }
 
@@ -299,7 +308,7 @@ function flattenTree(nodes: BrowserNode[]): { flat: Flattener[]; edges: [string,
         // find the assigned id: it's either cid or cid_N
         return resolveId(flat, c, cid);
       });
-      flat.push({
+      const entry: Flattener = {
         id,
         tag: e.tag,
         role: e.role,
@@ -311,7 +320,10 @@ function flattenTree(nodes: BrowserNode[]): { flat: Flattener[]; edges: [string,
         disabled: e.disabled,
         children: childIds,
         childIds,
-      });
+      };
+      if (e.state) entry.state = e.state;
+      if (e.hiddenByOpacity) entry.hiddenByOpacity = true;
+      flat.push(entry);
       edges.push(...childIds.map((c) => [id, c] as [string, string]));
     }
   }

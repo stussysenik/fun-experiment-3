@@ -19,7 +19,7 @@ function locatorFor(page, id) {
     "link_show": page.getByRole("link", { name: "show", exact: true }),
     "link_jobs": page.getByRole("link", { name: "jobs", exact: true }),
     "link_submit": page.getByRole("link", { name: "submit", exact: true }),
-    "span_": page.getByText("| | | | | |", { exact: true }),
+    "span_": page.getByText("| | | | | |", { exact: true }).nth(0),
     "cell_2": page.getByRole("cell").nth(1),
     "link_login": page.getByRole("link", { name: "login", exact: true }),
     "span": page.locator("span").nth(0),
@@ -30,532 +30,532 @@ function locatorFor(page, id) {
     "cell": page.getByRole("cell").nth(3),
     "row": page.getByRole("row").nth(1),
     "row_2": page.getByRole("row").nth(2),
-    "span_1": page.getByText("1.", { exact: true }),
+    "span_1": page.getByText("1.", { exact: true }).nth(0),
     "cell_5": page.getByRole("cell").nth(4),
     "div": page.locator("div").nth(0),
     "link_1": page.getByRole("link").nth(1),
     "center_1": page.locator("center").nth(0),
     "cell_6": page.getByRole("cell").nth(5),
     "link_watch_los_angeles_get_built_one_building": page.getByRole("link", { name: "Watch Los Angeles get built, one building at a time (1880–2026)", exact: true }),
-    "span_parcelscope_net": page.getByText("parcelscope.net", { exact: true }),
+    "span_parcelscope_net": page.getByText("parcelscope.net", { exact: true }).nth(0),
     "link_2": page.getByRole("link").nth(2),
-    "span__1": page.getByText("()", { exact: true }),
+    "span__1": page.getByText("()", { exact: true }).nth(0),
     "span_1": page.locator("span").nth(0),
     "cell_7": page.getByRole("cell").nth(6),
     "row_4": page.getByRole("row").nth(3),
     "cell_8": page.getByRole("cell").nth(7),
-    "span_39_points": page.getByText("39 points", { exact: true }),
+    "span_50_points": page.getByText("50 points", { exact: true }).nth(0),
     "link_rustywasm": page.getByRole("link", { name: "rustywasm", exact: true }),
-    "link_41_minutes_ago": page.getByRole("link", { name: "41 minutes ago", exact: true }),
+    "link_57_minutes_ago": page.getByRole("link", { name: "57 minutes ago", exact: true }),
     "span_2": page.locator("span").nth(0),
     "span_3": page.locator("span").nth(0),
     "link_hide": page.getByRole("link", { name: "hide", exact: true }),
-    "link_9_comments": page.getByRole("link", { name: "9 comments", exact: true }),
-    "span_by": page.getByText("by | |", { exact: true }),
+    "link_11_comments": page.getByRole("link", { name: "11 comments", exact: true }),
+    "span_by": page.getByText("by | |", { exact: true }).nth(0),
     "cell_9": page.getByRole("cell").nth(8),
     "row_5": page.getByRole("row").nth(4),
     "row_6": page.getByRole("row").nth(5),
-    "span_2": page.getByText("2.", { exact: true }),
+    "span_2": page.getByText("2.", { exact: true }).nth(0),
     "cell_10": page.getByRole("cell").nth(9),
     "div_1": page.locator("div").nth(0),
     "link_3": page.getByRole("link").nth(3),
     "center_2": page.locator("center").nth(0),
     "cell_11": page.getByRole("cell").nth(10),
     "link_bzip3": page.getByRole("link", { name: "bzip3", exact: true }),
-    "span_github_com_iczelia": page.getByText("github.com/iczelia", { exact: true }),
+    "span_github_com_iczelia": page.getByText("github.com/iczelia", { exact: true }).nth(0),
     "link_4": page.getByRole("link").nth(4),
-    "span__2": page.getByText("()", { exact: true }),
+    "span__2": page.getByText("()", { exact: true }).nth(1),
     "span_4": page.locator("span").nth(0),
     "cell_12": page.getByRole("cell").nth(11),
     "row_7": page.getByRole("row").nth(6),
     "cell_13": page.getByRole("cell").nth(12),
-    "span_296_points": page.getByText("296 points", { exact: true }),
+    "span_307_points": page.getByText("307 points", { exact: true }).nth(0),
     "link_tosh": page.getByRole("link", { name: "tosh", exact: true }),
-    "link_5_hours_ago": page.getByRole("link", { name: "5 hours ago", exact: true }),
+    "link_6_hours_ago": page.getByRole("link", { name: "6 hours ago", exact: true }),
     "span_5": page.locator("span").nth(0),
     "span_6": page.locator("span").nth(0),
     "link_hide_1": page.getByRole("link", { name: "hide", exact: true }),
-    "link_84_comments": page.getByRole("link", { name: "84 comments", exact: true }),
-    "span_by_1": page.getByText("by | |", { exact: true }),
+    "link_85_comments": page.getByRole("link", { name: "85 comments", exact: true }),
+    "span_by_1": page.getByText("by | |", { exact: true }).nth(1),
     "cell_14": page.getByRole("cell").nth(13),
     "row_8": page.getByRole("row").nth(7),
     "row_9": page.getByRole("row").nth(8),
-    "span_3": page.getByText("3.", { exact: true }),
+    "span_3": page.getByText("3.", { exact: true }).nth(0),
     "cell_15": page.getByRole("cell").nth(14),
     "div_2": page.locator("div").nth(0),
     "link_5": page.getByRole("link").nth(5),
     "center_3": page.locator("center").nth(0),
     "cell_16": page.getByRole("cell").nth(15),
     "link_keep_our_servers_running": page.getByRole("link", { name: "Keep Our Servers Running", exact: true }),
-    "span_blog_archive_org": page.getByText("blog.archive.org", { exact: true }),
+    "span_blog_archive_org": page.getByText("blog.archive.org", { exact: true }).nth(0),
     "link_6": page.getByRole("link").nth(6),
-    "span__3": page.getByText("()", { exact: true }),
+    "span__3": page.getByText("()", { exact: true }).nth(2),
     "span_7": page.locator("span").nth(0),
     "cell_17": page.getByRole("cell").nth(16),
     "row_10": page.getByRole("row").nth(9),
     "cell_18": page.getByRole("cell").nth(17),
-    "span_868_points": page.getByText("868 points", { exact: true }),
+    "span_877_points": page.getByText("877 points", { exact: true }).nth(0),
     "link_sonicrocketman": page.getByRole("link", { name: "sonicrocketman", exact: true }),
     "link_16_hours_ago": page.getByRole("link", { name: "16 hours ago", exact: true }),
     "span_8": page.locator("span").nth(0),
     "span_9": page.locator("span").nth(0),
     "link_hide_2": page.getByRole("link", { name: "hide", exact: true }),
-    "link_216_comments": page.getByRole("link", { name: "216 comments", exact: true }),
-    "span_by_2": page.getByText("by | |", { exact: true }),
+    "link_219_comments": page.getByRole("link", { name: "219 comments", exact: true }),
+    "span_by_2": page.getByText("by | |", { exact: true }).nth(2),
     "cell_19": page.getByRole("cell").nth(18),
     "row_11": page.getByRole("row").nth(10),
     "row_12": page.getByRole("row").nth(11),
-    "span_4": page.getByText("4.", { exact: true }),
+    "span_4": page.getByText("4.", { exact: true }).nth(0),
     "cell_20": page.getByRole("cell").nth(19),
     "div_3": page.locator("div").nth(0),
     "link_7": page.getByRole("link").nth(7),
     "center_4": page.locator("center").nth(0),
     "cell_21": page.getByRole("cell").nth(20),
-    "link_simple_is_not_small": page.getByRole("link", { name: "Simple Is Not Small", exact: true }),
-    "span_jyn_dev": page.getByText("jyn.dev", { exact: true }),
+    "link_tesla_killing_solar_roof_is_leaving_inst": page.getByRole("link", { name: "Tesla killing Solar Roof is leaving installers with six-figure losses", exact: true }),
+    "span_electrek_co": page.getByText("electrek.co", { exact: true }).nth(0),
     "link_8": page.getByRole("link").nth(8),
-    "span__4": page.getByText("()", { exact: true }),
+    "span__4": page.getByText("()", { exact: true }).nth(3),
     "span_10": page.locator("span").nth(0),
     "cell_22": page.getByRole("cell").nth(21),
     "row_13": page.getByRole("row").nth(12),
     "cell_23": page.getByRole("cell").nth(22),
-    "span_122_points": page.getByText("122 points", { exact: true }),
-    "link_zdw": page.getByRole("link", { name: "zdw", exact: true }),
-    "link_6_hours_ago": page.getByRole("link", { name: "6 hours ago", exact: true }),
+    "span_39_points": page.getByText("39 points", { exact: true }).nth(0),
+    "link_voxadam": page.getByRole("link", { name: "voxadam", exact: true }),
+    "link_40_minutes_ago": page.getByRole("link", { name: "40 minutes ago", exact: true }),
     "span_11": page.locator("span").nth(0),
     "span_12": page.locator("span").nth(0),
     "link_hide_3": page.getByRole("link", { name: "hide", exact: true }),
-    "link_40_comments": page.getByRole("link", { name: "40 comments", exact: true }),
-    "span_by_3": page.getByText("by | |", { exact: true }),
+    "link_18_comments": page.getByRole("link", { name: "18 comments", exact: true }),
+    "span_by_3": page.getByText("by | |", { exact: true }).nth(3),
     "cell_24": page.getByRole("cell").nth(23),
     "row_14": page.getByRole("row").nth(13),
     "row_15": page.getByRole("row").nth(14),
-    "span_5": page.getByText("5.", { exact: true }),
+    "span_5": page.getByText("5.", { exact: true }).nth(0),
     "cell_25": page.getByRole("cell").nth(24),
     "div_4": page.locator("div").nth(0),
     "link_9": page.getByRole("link").nth(9),
     "center_5": page.locator("center").nth(0),
     "cell_26": page.getByRole("cell").nth(25),
-    "link_postgresql_19_interactive_tour": page.getByRole("link", { name: "PostgreSQL 19 Interactive Tour", exact: true }),
-    "span_victoriametrics_com": page.getByText("victoriametrics.com", { exact: true }),
+    "link_methods_for_random_gradients": page.getByRole("link", { name: "Methods for Random Gradients", exact: true }),
+    "span_justinjay_wang": page.getByText("justinjay.wang", { exact: true }).nth(0),
     "link_10": page.getByRole("link").nth(10),
-    "span__5": page.getByText("()", { exact: true }),
+    "span__5": page.getByText("()", { exact: true }).nth(4),
     "span_13": page.locator("span").nth(0),
     "cell_27": page.getByRole("cell").nth(26),
     "row_16": page.getByRole("row").nth(15),
     "cell_28": page.getByRole("cell").nth(27),
-    "span_53_points": page.getByText("53 points", { exact: true }),
-    "link_valyala": page.getByRole("link", { name: "valyala", exact: true }),
-    "link_2_hours_ago": page.getByRole("link", { name: "2 hours ago", exact: true }),
+    "span_13_points": page.getByText("13 points", { exact: true }).nth(0),
+    "link_nickswalker": page.getByRole("link", { name: "nickswalker", exact: true }),
+    "link_1_hour_ago": page.getByRole("link", { name: "1 hour ago", exact: true }),
     "span_14": page.locator("span").nth(0),
     "span_15": page.locator("span").nth(0),
     "link_hide_4": page.getByRole("link", { name: "hide", exact: true }),
-    "link_10_comments": page.getByRole("link", { name: "10 comments", exact: true }),
-    "span_by_4": page.getByText("by | |", { exact: true }),
+    "link_2_comments": page.getByRole("link", { name: "2 comments", exact: true }),
+    "span_by_4": page.getByText("by | |", { exact: true }).nth(4),
     "cell_29": page.getByRole("cell").nth(28),
     "row_17": page.getByRole("row").nth(16),
     "row_18": page.getByRole("row").nth(17),
-    "span_6": page.getByText("6.", { exact: true }),
+    "span_6": page.getByText("6.", { exact: true }).nth(0),
     "cell_30": page.getByRole("cell").nth(29),
     "div_5": page.locator("div").nth(0),
     "link_11": page.getByRole("link").nth(11),
     "center_6": page.locator("center").nth(0),
     "cell_31": page.getByRole("cell").nth(30),
-    "link_c_is_not_a_low_level_language_2018": page.getByRole("link", { name: "C Is Not a Low-Level Language (2018)", exact: true }),
-    "span_acm_org": page.getByText("acm.org", { exact: true }),
+    "link_simple_is_not_small": page.getByRole("link", { name: "Simple Is Not Small", exact: true }),
+    "span_jyn_dev": page.getByText("jyn.dev", { exact: true }).nth(0),
     "link_12": page.getByRole("link").nth(12),
-    "span__6": page.getByText("()", { exact: true }),
+    "span__6": page.getByText("()", { exact: true }).nth(5),
     "span_16": page.locator("span").nth(0),
     "cell_32": page.getByRole("cell").nth(31),
     "row_19": page.getByRole("row").nth(18),
     "cell_33": page.getByRole("cell").nth(32),
-    "span_64_points": page.getByText("64 points", { exact: true }),
-    "link_tosh_1": page.getByRole("link", { name: "tosh", exact: true }),
-    "link_3_hours_ago": page.getByRole("link", { name: "3 hours ago", exact: true }),
+    "span_127_points": page.getByText("127 points", { exact: true }).nth(0),
+    "link_zdw": page.getByRole("link", { name: "zdw", exact: true }),
+    "link_6_hours_ago_1": page.getByRole("link", { name: "6 hours ago", exact: true }),
     "span_17": page.locator("span").nth(0),
     "span_18": page.locator("span").nth(0),
     "link_hide_5": page.getByRole("link", { name: "hide", exact: true }),
-    "link_46_comments": page.getByRole("link", { name: "46 comments", exact: true }),
-    "span_by_5": page.getByText("by | |", { exact: true }),
+    "link_43_comments": page.getByRole("link", { name: "43 comments", exact: true }),
+    "span_by_5": page.getByText("by | |", { exact: true }).nth(5),
     "cell_34": page.getByRole("cell").nth(33),
     "row_20": page.getByRole("row").nth(19),
     "row_21": page.getByRole("row").nth(20),
-    "span_7": page.getByText("7.", { exact: true }),
+    "span_7": page.getByText("7.", { exact: true }).nth(0),
     "cell_35": page.getByRole("cell").nth(34),
     "div_6": page.locator("div").nth(0),
     "link_13": page.getByRole("link").nth(13),
     "center_7": page.locator("center").nth(0),
     "cell_36": page.getByRole("cell").nth(35),
-    "link_caltech_mathathon_first_hackathon_ever_d": page.getByRole("link", { name: "Caltech Mathathon – first hackathon ever devoted to research level mathematics", exact: true }),
-    "span_mathathonchallenge_com": page.getByText("mathathonchallenge.com", { exact: true }),
+    "link_decoding_the_nec_v20_microcode": page.getByRole("link", { name: "Decoding the NEC V20 Microcode", exact: true }),
+    "span_martypc_blogspot_com": page.getByText("martypc.blogspot.com", { exact: true }).nth(0),
     "link_14": page.getByRole("link").nth(14),
-    "span__7": page.getByText("()", { exact: true }),
+    "span__7": page.getByText("()", { exact: true }).nth(6),
     "span_19": page.locator("span").nth(0),
     "cell_37": page.getByRole("cell").nth(36),
     "row_22": page.getByRole("row").nth(21),
     "cell_38": page.getByRole("cell").nth(37),
-    "span_180_points": page.getByText("180 points", { exact: true }),
-    "link_astroanax": page.getByRole("link", { name: "astroanax", exact: true }),
-    "link_10_hours_ago": page.getByRole("link", { name: "10 hours ago", exact: true }),
+    "span_63_points": page.getByText("63 points", { exact: true }).nth(0),
+    "link_mariuz": page.getByRole("link", { name: "mariuz", exact: true }),
+    "link_5_hours_ago": page.getByRole("link", { name: "5 hours ago", exact: true }),
     "span_20": page.locator("span").nth(0),
     "span_21": page.locator("span").nth(0),
     "link_hide_6": page.getByRole("link", { name: "hide", exact: true }),
-    "link_51_comments": page.getByRole("link", { name: "51 comments", exact: true }),
-    "span_by_6": page.getByText("by | |", { exact: true }),
+    "link_2_comments_1": page.getByRole("link", { name: "2 comments", exact: true }),
+    "span_by_6": page.getByText("by | |", { exact: true }).nth(6),
     "cell_39": page.getByRole("cell").nth(38),
     "row_23": page.getByRole("row").nth(22),
     "row_24": page.getByRole("row").nth(23),
-    "span_8": page.getByText("8.", { exact: true }),
+    "span_8": page.getByText("8.", { exact: true }).nth(0),
     "cell_40": page.getByRole("cell").nth(39),
     "div_7": page.locator("div").nth(0),
     "link_15": page.getByRole("link").nth(15),
     "center_8": page.locator("center").nth(0),
     "cell_41": page.getByRole("cell").nth(40),
-    "link_the_dataflow_model_revisited": page.getByRole("link", { name: "The Dataflow Model Revisited", exact: true }),
-    "span_vldb_org": page.getByText("vldb.org", { exact: true }),
+    "link_caltech_mathathon_first_hackathon_ever_d": page.getByRole("link", { name: "Caltech Mathathon – first hackathon ever devoted to research level mathematics", exact: true }),
+    "span_mathathonchallenge_com": page.getByText("mathathonchallenge.com", { exact: true }).nth(0),
     "link_16": page.getByRole("link").nth(16),
-    "span__8": page.getByText("()", { exact: true }),
+    "span__8": page.getByText("()", { exact: true }).nth(7),
     "span_22": page.locator("span").nth(0),
     "cell_42": page.getByRole("cell").nth(41),
     "row_25": page.getByRole("row").nth(24),
     "cell_43": page.getByRole("cell").nth(42),
-    "span_51_points": page.getByText("51 points", { exact: true }),
-    "link_scott_s": page.getByRole("link", { name: "scott_s", exact: true }),
-    "link_4_hours_ago": page.getByRole("link", { name: "4 hours ago", exact: true }),
+    "span_184_points": page.getByText("184 points", { exact: true }).nth(0),
+    "link_astroanax": page.getByRole("link", { name: "astroanax", exact: true }),
+    "link_10_hours_ago": page.getByRole("link", { name: "10 hours ago", exact: true }),
     "span_23": page.locator("span").nth(0),
     "span_24": page.locator("span").nth(0),
     "link_hide_7": page.getByRole("link", { name: "hide", exact: true }),
-    "link_10_comments_1": page.getByRole("link", { name: "10 comments", exact: true }),
-    "span_by_7": page.getByText("by | |", { exact: true }),
+    "link_52_comments": page.getByRole("link", { name: "52 comments", exact: true }),
+    "span_by_7": page.getByText("by | |", { exact: true }).nth(7),
     "cell_44": page.getByRole("cell").nth(43),
     "row_26": page.getByRole("row").nth(25),
     "row_27": page.getByRole("row").nth(26),
-    "span_9": page.getByText("9.", { exact: true }),
+    "span_9": page.getByText("9.", { exact: true }).nth(0),
     "cell_45": page.getByRole("cell").nth(44),
     "div_8": page.locator("div").nth(0),
     "link_17": page.getByRole("link").nth(17),
     "center_9": page.locator("center").nth(0),
     "cell_46": page.getByRole("cell").nth(45),
-    "link_decoding_the_nec_v20_microcode": page.getByRole("link", { name: "Decoding the NEC V20 Microcode", exact: true }),
-    "span_martypc_blogspot_com": page.getByText("martypc.blogspot.com", { exact: true }),
+    "link_the_dataflow_model_revisited": page.getByRole("link", { name: "The Dataflow Model Revisited", exact: true }),
+    "span_vldb_org": page.getByText("vldb.org", { exact: true }).nth(0),
     "link_18": page.getByRole("link").nth(18),
-    "span__9": page.getByText("()", { exact: true }),
+    "span__9": page.getByText("()", { exact: true }).nth(8),
     "span_25": page.locator("span").nth(0),
     "cell_47": page.getByRole("cell").nth(46),
     "row_28": page.getByRole("row").nth(27),
     "cell_48": page.getByRole("cell").nth(47),
-    "span_56_points": page.getByText("56 points", { exact: true }),
-    "link_mariuz": page.getByRole("link", { name: "mariuz", exact: true }),
-    "link_5_hours_ago_1": page.getByRole("link", { name: "5 hours ago", exact: true }),
+    "span_53_points": page.getByText("53 points", { exact: true }).nth(0),
+    "link_scott_s": page.getByRole("link", { name: "scott_s", exact: true }),
+    "link_4_hours_ago": page.getByRole("link", { name: "4 hours ago", exact: true }),
     "span_26": page.locator("span").nth(0),
     "span_27": page.locator("span").nth(0),
     "link_hide_8": page.getByRole("link", { name: "hide", exact: true }),
-    "link_2_comments": page.getByRole("link", { name: "2 comments", exact: true }),
-    "span_by_8": page.getByText("by | |", { exact: true }),
+    "link_11_comments_1": page.getByRole("link", { name: "11 comments", exact: true }),
+    "span_by_8": page.getByText("by | |", { exact: true }).nth(8),
     "cell_49": page.getByRole("cell").nth(48),
     "row_29": page.getByRole("row").nth(28),
     "row_30": page.getByRole("row").nth(29),
-    "span_10": page.getByText("10.", { exact: true }),
+    "span_10": page.getByText("10.", { exact: true }).nth(0),
     "cell_50": page.getByRole("cell").nth(49),
     "div_9": page.locator("div").nth(0),
     "link_19": page.getByRole("link").nth(19),
     "center_10": page.locator("center").nth(0),
     "cell_51": page.getByRole("cell").nth(50),
-    "link_no_constitutional_right_to_clean_water_f": page.getByRole("link", { name: "No constitutional right to clean water, federal court finds", exact: true }),
-    "span_usatoday_com": page.getByText("usatoday.com", { exact: true }),
+    "link_postgresql_19_interactive_tour": page.getByRole("link", { name: "PostgreSQL 19 Interactive Tour", exact: true }),
+    "span_victoriametrics_com": page.getByText("victoriametrics.com", { exact: true }).nth(0),
     "link_20": page.getByRole("link").nth(20),
-    "span__10": page.getByText("()", { exact: true }),
+    "span__10": page.getByText("()", { exact: true }).nth(9),
     "span_28": page.locator("span").nth(0),
     "cell_52": page.getByRole("cell").nth(51),
     "row_31": page.getByRole("row").nth(30),
     "cell_53": page.getByRole("cell").nth(52),
-    "span_92_points": page.getByText("92 points", { exact: true }),
-    "link_measurablefunc": page.getByRole("link", { name: "measurablefunc", exact: true }),
-    "link_1_hour_ago": page.getByRole("link", { name: "1 hour ago", exact: true }),
+    "span_58_points": page.getByText("58 points", { exact: true }).nth(0),
+    "link_valyala": page.getByRole("link", { name: "valyala", exact: true }),
+    "link_2_hours_ago": page.getByRole("link", { name: "2 hours ago", exact: true }),
     "span_29": page.locator("span").nth(0),
     "span_30": page.locator("span").nth(0),
     "link_hide_9": page.getByRole("link", { name: "hide", exact: true }),
-    "link_60_comments": page.getByRole("link", { name: "60 comments", exact: true }),
-    "span_by_9": page.getByText("by | |", { exact: true }),
+    "link_13_comments": page.getByRole("link", { name: "13 comments", exact: true }),
+    "span_by_9": page.getByText("by | |", { exact: true }).nth(9),
     "cell_54": page.getByRole("cell").nth(53),
     "row_32": page.getByRole("row").nth(31),
     "row_33": page.getByRole("row").nth(32),
-    "span_11": page.getByText("11.", { exact: true }),
+    "span_11": page.getByText("11.", { exact: true }).nth(0),
     "cell_55": page.getByRole("cell").nth(54),
     "div_10": page.locator("div").nth(0),
     "link_21": page.getByRole("link").nth(21),
     "center_11": page.locator("center").nth(0),
     "cell_56": page.getByRole("cell").nth(55),
-    "link_show_hn_homecat_design_your_backyard_off": page.getByRole("link", { name: "Show HN: HomeCat – Design your backyard office", exact: true }),
-    "span_myhomecat_com": page.getByText("myhomecat.com", { exact: true }),
+    "link_live_map_of_public_transport_in_belgium": page.getByRole("link", { name: "Live map of public transport in Belgium", exact: true }),
+    "span_openbaarvervoerbelgie_be": page.getByText("openbaarvervoerbelgie.be", { exact: true }).nth(0),
     "link_22": page.getByRole("link").nth(22),
-    "span__11": page.getByText("()", { exact: true }),
+    "span__11": page.getByText("()", { exact: true }).nth(10),
     "span_31": page.locator("span").nth(0),
     "cell_57": page.getByRole("cell").nth(56),
     "row_34": page.getByRole("row").nth(33),
     "cell_58": page.getByRole("cell").nth(57),
-    "span_4_points": page.getByText("4 points", { exact: true }),
-    "link_dearilos": page.getByRole("link", { name: "dearilos", exact: true }),
-    "link_1_hour_ago_1": page.getByRole("link", { name: "1 hour ago", exact: true }),
+    "span_163_points": page.getByText("163 points", { exact: true }).nth(0),
+    "link_coinfused": page.getByRole("link", { name: "coinfused", exact: true }),
+    "link_10_hours_ago_1": page.getByRole("link", { name: "10 hours ago", exact: true }),
     "span_32": page.locator("span").nth(0),
     "span_33": page.locator("span").nth(0),
     "link_hide_10": page.getByRole("link", { name: "hide", exact: true }),
-    "link_1_comment": page.getByRole("link", { name: "1 comment", exact: true }),
-    "span_by_10": page.getByText("by | |", { exact: true }),
+    "link_72_comments": page.getByRole("link", { name: "72 comments", exact: true }),
+    "span_by_10": page.getByText("by | |", { exact: true }).nth(10),
     "cell_59": page.getByRole("cell").nth(58),
     "row_35": page.getByRole("row").nth(34),
     "row_36": page.getByRole("row").nth(35),
-    "span_12": page.getByText("12.", { exact: true }),
+    "span_12": page.getByText("12.", { exact: true }).nth(0),
     "cell_60": page.getByRole("cell").nth(59),
     "div_11": page.locator("div").nth(0),
     "link_23": page.getByRole("link").nth(23),
     "center_12": page.locator("center").nth(0),
     "cell_61": page.getByRole("cell").nth(60),
-    "link_live_map_of_public_transport_in_belgium": page.getByRole("link", { name: "Live map of public transport in Belgium", exact: true }),
-    "span_openbaarvervoerbelgie_be": page.getByText("openbaarvervoerbelgie.be", { exact: true }),
+    "link_c_is_not_a_low_level_language_2018": page.getByRole("link", { name: "C Is Not a Low-Level Language (2018)", exact: true }),
+    "span_acm_org": page.getByText("acm.org", { exact: true }).nth(0),
     "link_24": page.getByRole("link").nth(24),
-    "span__12": page.getByText("()", { exact: true }),
+    "span__12": page.getByText("()", { exact: true }).nth(11),
     "span_34": page.locator("span").nth(0),
     "cell_62": page.getByRole("cell").nth(61),
     "row_37": page.getByRole("row").nth(36),
     "cell_63": page.getByRole("cell").nth(62),
-    "span_161_points": page.getByText("161 points", { exact: true }),
-    "link_coinfused": page.getByRole("link", { name: "coinfused", exact: true }),
-    "link_10_hours_ago_1": page.getByRole("link", { name: "10 hours ago", exact: true }),
+    "span_67_points": page.getByText("67 points", { exact: true }).nth(0),
+    "link_tosh_1": page.getByRole("link", { name: "tosh", exact: true }),
+    "link_4_hours_ago_1": page.getByRole("link", { name: "4 hours ago", exact: true }),
     "span_35": page.locator("span").nth(0),
     "span_36": page.locator("span").nth(0),
     "link_hide_11": page.getByRole("link", { name: "hide", exact: true }),
-    "link_72_comments": page.getByRole("link", { name: "72 comments", exact: true }),
-    "span_by_11": page.getByText("by | |", { exact: true }),
+    "link_54_comments": page.getByRole("link", { name: "54 comments", exact: true }),
+    "span_by_11": page.getByText("by | |", { exact: true }).nth(11),
     "cell_64": page.getByRole("cell").nth(63),
     "row_38": page.getByRole("row").nth(37),
     "row_39": page.getByRole("row").nth(38),
-    "span_13": page.getByText("13.", { exact: true }),
+    "span_13": page.getByText("13.", { exact: true }).nth(0),
     "cell_65": page.getByRole("cell").nth(64),
     "div_12": page.locator("div").nth(0),
     "link_25": page.getByRole("link").nth(25),
     "center_13": page.locator("center").nth(0),
     "cell_66": page.getByRole("cell").nth(65),
-    "link_216m_spy_tvs_the_lg_smart_tv_problem_vid": page.getByRole("link", { name: "216M Spy TVs – The LG Smart TV Problem [video]", exact: true }),
-    "span_youtube_com": page.getByText("youtube.com", { exact: true }),
+    "link_show_hn_homecat_design_your_backyard_off": page.getByRole("link", { name: "Show HN: HomeCat – Design your backyard office", exact: true }),
+    "span_myhomecat_com": page.getByText("myhomecat.com", { exact: true }).nth(0),
     "link_26": page.getByRole("link").nth(26),
-    "span__13": page.getByText("()", { exact: true }),
+    "span__13": page.getByText("()", { exact: true }).nth(12),
     "span_37": page.locator("span").nth(0),
     "cell_67": page.getByRole("cell").nth(66),
     "row_40": page.getByRole("row").nth(39),
     "cell_68": page.getByRole("cell").nth(67),
-    "span_177_points": page.getByText("177 points", { exact: true }),
-    "link_treve": page.getByRole("link", { name: "treve", exact: true }),
-    "link_18_hours_ago": page.getByRole("link", { name: "18 hours ago", exact: true }),
+    "span_6_points": page.getByText("6 points", { exact: true }).nth(0),
+    "link_dearilos": page.getByRole("link", { name: "dearilos", exact: true }),
+    "link_1_hour_ago_1": page.getByRole("link", { name: "1 hour ago", exact: true }),
     "span_38": page.locator("span").nth(0),
     "span_39": page.locator("span").nth(0),
     "link_hide_12": page.getByRole("link", { name: "hide", exact: true }),
-    "link_552_comments": page.getByRole("link", { name: "552 comments", exact: true }),
-    "span_by_12": page.getByText("by | |", { exact: true }),
+    "link_3_comments": page.getByRole("link", { name: "3 comments", exact: true }),
+    "span_by_12": page.getByText("by | |", { exact: true }).nth(12),
     "cell_69": page.getByRole("cell").nth(68),
     "row_41": page.getByRole("row").nth(40),
     "row_42": page.getByRole("row").nth(41),
-    "span_14": page.getByText("14.", { exact: true }),
+    "span_14": page.getByText("14.", { exact: true }).nth(0),
     "cell_70": page.getByRole("cell").nth(69),
     "div_13": page.locator("div").nth(0),
     "link_27": page.getByRole("link").nth(27),
     "center_14": page.locator("center").nth(0),
     "cell_71": page.getByRole("cell").nth(70),
-    "link_whistle_synth": page.getByRole("link", { name: "Whistle Synth", exact: true }),
-    "span_jefftk_com": page.getByText("jefftk.com", { exact: true }),
+    "link_216m_spy_tvs_the_lg_smart_tv_problem_vid": page.getByRole("link", { name: "216M Spy TVs – The LG Smart TV Problem [video]", exact: true }),
+    "span_youtube_com": page.getByText("youtube.com", { exact: true }).nth(0),
     "link_28": page.getByRole("link").nth(28),
-    "span__14": page.getByText("()", { exact: true }),
+    "span__14": page.getByText("()", { exact: true }).nth(13),
     "span_40": page.locator("span").nth(0),
     "cell_72": page.getByRole("cell").nth(71),
     "row_43": page.getByRole("row").nth(42),
     "cell_73": page.getByRole("cell").nth(72),
-    "span_36_points": page.getByText("36 points", { exact: true }),
-    "link_luu": page.getByRole("link", { name: "luu", exact: true }),
-    "link_6_hours_ago_1": page.getByRole("link", { name: "6 hours ago", exact: true }),
+    "span_203_points": page.getByText("203 points", { exact: true }).nth(0),
+    "link_treve": page.getByRole("link", { name: "treve", exact: true }),
+    "link_18_hours_ago": page.getByRole("link", { name: "18 hours ago", exact: true }),
     "span_41": page.locator("span").nth(0),
     "span_42": page.locator("span").nth(0),
     "link_hide_13": page.getByRole("link", { name: "hide", exact: true }),
-    "link_11_comments": page.getByRole("link", { name: "11 comments", exact: true }),
-    "span_by_13": page.getByText("by | |", { exact: true }),
+    "link_564_comments": page.getByRole("link", { name: "564 comments", exact: true }),
+    "span_by_13": page.getByText("by | |", { exact: true }).nth(13),
     "cell_74": page.getByRole("cell").nth(73),
     "row_44": page.getByRole("row").nth(43),
     "row_45": page.getByRole("row").nth(44),
-    "span_15": page.getByText("15.", { exact: true }),
+    "span_15": page.getByText("15.", { exact: true }).nth(0),
     "cell_75": page.getByRole("cell").nth(74),
     "div_14": page.locator("div").nth(0),
     "link_29": page.getByRole("link").nth(29),
     "center_15": page.locator("center").nth(0),
     "cell_76": page.getByRole("cell").nth(75),
-    "link_speculative_decoding_in_vllm_on_amd_gpus": page.getByRole("link", { name: "Speculative Decoding in vLLM on AMD GPUs", exact: true }),
-    "span_vllm_ai": page.getByText("vllm.ai", { exact: true }),
+    "link_bill_gates_tries_to_install_moviemaker_2": page.getByRole("link", { name: "Bill Gates tries to install MovieMaker (2003)", exact: true }),
+    "span_techemails_com": page.getByText("techemails.com", { exact: true }).nth(0),
     "link_30": page.getByRole("link").nth(30),
-    "span__15": page.getByText("()", { exact: true }),
+    "span__15": page.getByText("()", { exact: true }).nth(14),
     "span_43": page.locator("span").nth(0),
     "cell_77": page.getByRole("cell").nth(76),
     "row_46": page.getByRole("row").nth(45),
     "cell_78": page.getByRole("cell").nth(77),
-    "span_113_points": page.getByText("113 points", { exact: true }),
-    "link_ankitg12": page.getByRole("link", { name: "ankitg12", exact: true }),
-    "link_10_hours_ago_2": page.getByRole("link", { name: "10 hours ago", exact: true }),
+    "span_221_points": page.getByText("221 points", { exact: true }).nth(0),
+    "link_highfrequency": page.getByRole("link", { name: "highfrequency", exact: true }),
+    "link_4_hours_ago_2": page.getByRole("link", { name: "4 hours ago", exact: true }),
     "span_44": page.locator("span").nth(0),
     "span_45": page.locator("span").nth(0),
     "link_hide_14": page.getByRole("link", { name: "hide", exact: true }),
-    "link_40_comments_1": page.getByRole("link", { name: "40 comments", exact: true }),
-    "span_by_14": page.getByText("by | |", { exact: true }),
+    "link_152_comments": page.getByRole("link", { name: "152 comments", exact: true }),
+    "span_by_14": page.getByText("by | |", { exact: true }).nth(14),
     "cell_79": page.getByRole("cell").nth(78),
     "row_47": page.getByRole("row").nth(46),
     "row_48": page.getByRole("row").nth(47),
-    "span_16": page.getByText("16.", { exact: true }),
+    "span_16": page.getByText("16.", { exact: true }).nth(0),
     "cell_80": page.getByRole("cell").nth(79),
     "div_15": page.locator("div").nth(0),
     "link_31": page.getByRole("link").nth(31),
     "center_16": page.locator("center").nth(0),
     "cell_81": page.getByRole("cell").nth(80),
-    "link_academia_as_a_d_index_measuring_contest": page.getByRole("link", { name: "Academia as a d-index measuring contest", exact: true }),
-    "span_kevinmunger_substack_com": page.getByText("kevinmunger.substack.com", { exact: true }),
+    "link_whistle_synth": page.getByRole("link", { name: "Whistle Synth", exact: true }),
+    "span_jefftk_com": page.getByText("jefftk.com", { exact: true }).nth(0),
     "link_32": page.getByRole("link").nth(32),
-    "span__16": page.getByText("()", { exact: true }),
+    "span__16": page.getByText("()", { exact: true }).nth(15),
     "span_46": page.locator("span").nth(0),
     "cell_82": page.getByRole("cell").nth(81),
     "row_49": page.getByRole("row").nth(48),
     "cell_83": page.getByRole("cell").nth(82),
-    "span_12_points": page.getByText("12 points", { exact: true }),
-    "link_surprisetalk": page.getByRole("link", { name: "surprisetalk", exact: true }),
-    "link_2_hours_ago_1": page.getByRole("link", { name: "2 hours ago", exact: true }),
+    "span_39_points_1": page.getByText("39 points", { exact: true }).nth(1),
+    "link_luu": page.getByRole("link", { name: "luu", exact: true }),
+    "link_6_hours_ago_2": page.getByRole("link", { name: "6 hours ago", exact: true }),
     "span_47": page.locator("span").nth(0),
     "span_48": page.locator("span").nth(0),
     "link_hide_15": page.getByRole("link", { name: "hide", exact: true }),
-    "link_discuss": page.getByRole("link", { name: "discuss", exact: true }),
-    "span_by_15": page.getByText("by | |", { exact: true }),
+    "link_11_comments_2": page.getByRole("link", { name: "11 comments", exact: true }),
+    "span_by_15": page.getByText("by | |", { exact: true }).nth(15),
     "cell_84": page.getByRole("cell").nth(83),
     "row_50": page.getByRole("row").nth(49),
     "row_51": page.getByRole("row").nth(50),
-    "span_17": page.getByText("17.", { exact: true }),
+    "span_17": page.getByText("17.", { exact: true }).nth(0),
     "cell_85": page.getByRole("cell").nth(84),
     "div_16": page.locator("div").nth(0),
     "link_33": page.getByRole("link").nth(33),
     "center_17": page.locator("center").nth(0),
     "cell_86": page.getByRole("cell").nth(85),
-    "link_de_brainrot_vacations": page.getByRole("link", { name: "De-Brainrot Vacations", exact: true }),
-    "span_devz_cl": page.getByText("devz.cl", { exact: true }),
+    "link_academia_as_a_d_index_measuring_contest": page.getByRole("link", { name: "Academia as a d-index measuring contest", exact: true }),
+    "span_kevinmunger_substack_com": page.getByText("kevinmunger.substack.com", { exact: true }).nth(0),
     "link_34": page.getByRole("link").nth(34),
-    "span__17": page.getByText("()", { exact: true }),
+    "span__17": page.getByText("()", { exact: true }).nth(16),
     "span_49": page.locator("span").nth(0),
     "cell_87": page.getByRole("cell").nth(86),
     "row_52": page.getByRole("row").nth(51),
     "cell_88": page.getByRole("cell").nth(87),
-    "span_428_points": page.getByText("428 points", { exact: true }),
-    "link_danielvz": page.getByRole("link", { name: "DanielVZ", exact: true }),
-    "link_6_hours_ago_2": page.getByRole("link", { name: "6 hours ago", exact: true }),
+    "span_16_points": page.getByText("16 points", { exact: true }).nth(0),
+    "link_surprisetalk": page.getByRole("link", { name: "surprisetalk", exact: true }),
+    "link_2_hours_ago_1": page.getByRole("link", { name: "2 hours ago", exact: true }),
     "span_50": page.locator("span").nth(0),
     "span_51": page.locator("span").nth(0),
     "link_hide_16": page.getByRole("link", { name: "hide", exact: true }),
-    "link_176_comments": page.getByRole("link", { name: "176 comments", exact: true }),
-    "span_by_16": page.getByText("by | |", { exact: true }),
+    "link_discuss": page.getByRole("link", { name: "discuss", exact: true }),
+    "span_by_16": page.getByText("by | |", { exact: true }).nth(16),
     "cell_89": page.getByRole("cell").nth(88),
     "row_53": page.getByRole("row").nth(52),
     "row_54": page.getByRole("row").nth(53),
-    "span_18": page.getByText("18.", { exact: true }),
+    "span_18": page.getByText("18.", { exact: true }).nth(0),
     "cell_90": page.getByRole("cell").nth(89),
     "div_17": page.locator("div").nth(0),
     "link_35": page.getByRole("link").nth(35),
     "center_18": page.locator("center").nth(0),
     "cell_91": page.getByRole("cell").nth(90),
-    "link_smartphone_makers_don_t_bother_to_comply": page.getByRole("link", { name: "Smartphone makers don't bother to comply with EU repairability requirements", exact: true }),
-    "span_theregister_com": page.getByText("theregister.com", { exact: true }),
+    "link_speculative_decoding_in_vllm_on_amd_gpus": page.getByRole("link", { name: "Speculative Decoding in vLLM on AMD GPUs", exact: true }),
+    "span_vllm_ai": page.getByText("vllm.ai", { exact: true }).nth(0),
     "link_36": page.getByRole("link").nth(36),
-    "span__18": page.getByText("()", { exact: true }),
+    "span__18": page.getByText("()", { exact: true }).nth(17),
     "span_52": page.locator("span").nth(0),
     "cell_92": page.getByRole("cell").nth(91),
     "row_55": page.getByRole("row").nth(54),
     "cell_93": page.getByRole("cell").nth(92),
-    "span_240_points": page.getByText("240 points", { exact: true }),
-    "link_mdp2021": page.getByRole("link", { name: "mdp2021", exact: true }),
-    "link_7_hours_ago": page.getByRole("link", { name: "7 hours ago", exact: true }),
+    "span_117_points": page.getByText("117 points", { exact: true }).nth(0),
+    "link_ankitg12": page.getByRole("link", { name: "ankitg12", exact: true }),
+    "link_10_hours_ago_2": page.getByRole("link", { name: "10 hours ago", exact: true }),
     "span_53": page.locator("span").nth(0),
     "span_54": page.locator("span").nth(0),
     "link_hide_17": page.getByRole("link", { name: "hide", exact: true }),
-    "link_132_comments": page.getByRole("link", { name: "132 comments", exact: true }),
-    "span_by_17": page.getByText("by | |", { exact: true }),
+    "link_40_comments": page.getByRole("link", { name: "40 comments", exact: true }),
+    "span_by_17": page.getByText("by | |", { exact: true }).nth(17),
     "cell_94": page.getByRole("cell").nth(93),
     "row_56": page.getByRole("row").nth(55),
     "row_57": page.getByRole("row").nth(56),
-    "span_19": page.getByText("19.", { exact: true }),
+    "span_19": page.getByText("19.", { exact: true }).nth(0),
     "cell_95": page.getByRole("cell").nth(94),
     "div_18": page.locator("div").nth(0),
     "link_37": page.getByRole("link").nth(37),
     "center_19": page.locator("center").nth(0),
     "cell_96": page.getByRole("cell").nth(95),
-    "link_methods_for_random_gradients": page.getByRole("link", { name: "Methods for Random Gradients", exact: true }),
-    "span_justinjay_wang": page.getByText("justinjay.wang", { exact: true }),
+    "link_de_brainrot_vacations": page.getByRole("link", { name: "De-Brainrot Vacations", exact: true }),
+    "span_devz_cl": page.getByText("devz.cl", { exact: true }).nth(0),
     "link_38": page.getByRole("link").nth(38),
-    "span__19": page.getByText("()", { exact: true }),
+    "span__19": page.getByText("()", { exact: true }).nth(18),
     "span_55": page.locator("span").nth(0),
     "cell_97": page.getByRole("cell").nth(96),
     "row_58": page.getByRole("row").nth(57),
     "cell_98": page.getByRole("cell").nth(97),
-    "span_4_points_1": page.getByText("4 points", { exact: true }),
-    "link_nickswalker": page.getByRole("link", { name: "nickswalker", exact: true }),
-    "link_1_hour_ago_2": page.getByRole("link", { name: "1 hour ago", exact: true }),
+    "span_437_points": page.getByText("437 points", { exact: true }).nth(0),
+    "link_danielvz": page.getByRole("link", { name: "DanielVZ", exact: true }),
+    "link_6_hours_ago_3": page.getByRole("link", { name: "6 hours ago", exact: true }),
     "span_56": page.locator("span").nth(0),
     "span_57": page.locator("span").nth(0),
     "link_hide_18": page.getByRole("link", { name: "hide", exact: true }),
-    "link_discuss_1": page.getByRole("link", { name: "discuss", exact: true }),
-    "span_by_18": page.getByText("by | |", { exact: true }),
+    "link_176_comments": page.getByRole("link", { name: "176 comments", exact: true }),
+    "span_by_18": page.getByText("by | |", { exact: true }).nth(18),
     "cell_99": page.getByRole("cell").nth(98),
     "row_59": page.getByRole("row").nth(58),
     "row_60": page.getByRole("row").nth(59),
-    "span_20": page.getByText("20.", { exact: true }),
+    "span_20": page.getByText("20.", { exact: true }).nth(0),
     "cell_100": page.getByRole("cell").nth(99),
     "div_19": page.locator("div").nth(0),
     "link_39": page.getByRole("link").nth(39),
     "center_20": page.locator("center").nth(0),
     "cell_101": page.getByRole("cell").nth(100),
-    "link_splash_free_urinals_2025": page.getByRole("link", { name: "Splash-free urinals (2025)", exact: true }),
-    "span_oup_com": page.getByText("oup.com", { exact: true }),
+    "link_smartphone_makers_don_t_bother_to_comply": page.getByRole("link", { name: "Smartphone makers don't bother to comply with EU repairability requirements", exact: true }),
+    "span_theregister_com": page.getByText("theregister.com", { exact: true }).nth(0),
     "link_40": page.getByRole("link").nth(40),
-    "span__20": page.getByText("()", { exact: true }),
+    "span__20": page.getByText("()", { exact: true }).nth(19),
     "span_58": page.locator("span").nth(0),
     "cell_102": page.getByRole("cell").nth(101),
     "row_61": page.getByRole("row").nth(60),
     "cell_103": page.getByRole("cell").nth(102),
-    "span_198_points": page.getByText("198 points", { exact: true }),
-    "link_u1hcw9nx": page.getByRole("link", { name: "u1hcw9nx", exact: true }),
-    "link_6_hours_ago_3": page.getByRole("link", { name: "6 hours ago", exact: true }),
+    "span_246_points": page.getByText("246 points", { exact: true }).nth(0),
+    "link_mdp2021": page.getByRole("link", { name: "mdp2021", exact: true }),
+    "link_8_hours_ago": page.getByRole("link", { name: "8 hours ago", exact: true }),
     "span_59": page.locator("span").nth(0),
     "span_60": page.locator("span").nth(0),
     "link_hide_19": page.getByRole("link", { name: "hide", exact: true }),
-    "link_106_comments": page.getByRole("link", { name: "106 comments", exact: true }),
-    "span_by_19": page.getByText("by | |", { exact: true }),
+    "link_136_comments": page.getByRole("link", { name: "136 comments", exact: true }),
+    "span_by_19": page.getByText("by | |", { exact: true }).nth(19),
     "cell_104": page.getByRole("cell").nth(103),
     "row_62": page.getByRole("row").nth(61),
     "row_63": page.getByRole("row").nth(62),
-    "span_21": page.getByText("21.", { exact: true }),
+    "span_21": page.getByText("21.", { exact: true }).nth(0),
     "cell_105": page.getByRole("cell").nth(104),
     "div_20": page.locator("div").nth(0),
     "link_41": page.getByRole("link").nth(41),
     "center_21": page.locator("center").nth(0),
     "cell_106": page.getByRole("cell").nth(105),
     "link_impedance_matching_2017": page.getByRole("link", { name: "Impedance Matching (2017)", exact: true }),
-    "span_edge_org": page.getByText("edge.org", { exact: true }),
+    "span_edge_org": page.getByText("edge.org", { exact: true }).nth(0),
     "link_42": page.getByRole("link").nth(42),
-    "span__21": page.getByText("()", { exact: true }),
+    "span__21": page.getByText("()", { exact: true }).nth(20),
     "span_61": page.locator("span").nth(0),
     "cell_107": page.getByRole("cell").nth(106),
     "row_64": page.getByRole("row").nth(63),
     "cell_108": page.getByRole("cell").nth(107),
-    "span_68_points": page.getByText("68 points", { exact: true }),
+    "span_70_points": page.getByText("70 points", { exact: true }).nth(0),
     "link_muti": page.getByRole("link", { name: "muti", exact: true }),
     "link_9_hours_ago": page.getByRole("link", { name: "9 hours ago", exact: true }),
     "span_62": page.locator("span").nth(0),
     "span_63": page.locator("span").nth(0),
     "link_hide_20": page.getByRole("link", { name: "hide", exact: true }),
     "link_22_comments": page.getByRole("link", { name: "22 comments", exact: true }),
-    "span_by_20": page.getByText("by | |", { exact: true }),
+    "span_by_20": page.getByText("by | |", { exact: true }).nth(20),
     "cell_109": page.getByRole("cell").nth(108),
     "row_65": page.getByRole("row").nth(64),
     "row_66": page.getByRole("row").nth(65),
-    "span_22": page.getByText("22.", { exact: true }),
+    "span_22": page.getByText("22.", { exact: true }).nth(0),
     "cell_110": page.getByRole("cell").nth(109),
     "div_21": page.locator("div").nth(0),
     "link_43": page.getByRole("link").nth(43),
@@ -566,211 +566,211 @@ function locatorFor(page, id) {
     "cell_112": page.getByRole("cell").nth(111),
     "row_67": page.getByRole("row").nth(66),
     "cell_113": page.getByRole("cell").nth(112),
-    "span_268_points": page.getByText("268 points", { exact: true }),
+    "span_272_points": page.getByText("272 points", { exact: true }).nth(0),
     "link_jmpman": page.getByRole("link", { name: "jmpman", exact: true }),
-    "link_18_hours_ago_1": page.getByRole("link", { name: "18 hours ago", exact: true }),
+    "link_19_hours_ago": page.getByRole("link", { name: "19 hours ago", exact: true }),
     "span_65": page.locator("span").nth(0),
     "span_66": page.locator("span").nth(0),
     "link_hide_21": page.getByRole("link", { name: "hide", exact: true }),
-    "link_146_comments": page.getByRole("link", { name: "146 comments", exact: true }),
-    "span_by_21": page.getByText("by | |", { exact: true }),
+    "link_147_comments": page.getByRole("link", { name: "147 comments", exact: true }),
+    "span_by_21": page.getByText("by | |", { exact: true }).nth(21),
     "cell_114": page.getByRole("cell").nth(113),
     "row_68": page.getByRole("row").nth(67),
     "row_69": page.getByRole("row").nth(68),
-    "span_23": page.getByText("23.", { exact: true }),
+    "span_23": page.getByText("23.", { exact: true }).nth(0),
     "cell_115": page.getByRole("cell").nth(114),
     "div_22": page.locator("div").nth(0),
     "link_44": page.getByRole("link").nth(44),
     "center_23": page.locator("center").nth(0),
     "cell_116": page.getByRole("cell").nth(115),
-    "link_making_a_python_interpreter_in_1024_byte": page.getByRole("link", { name: "Making a Python interpreter in 1024 bytes", exact: true }),
-    "span_austinhenley_com": page.getByText("austinhenley.com", { exact: true }),
+    "link_splash_free_urinals_2025": page.getByRole("link", { name: "Splash-free urinals (2025)", exact: true }),
+    "span_oup_com": page.getByText("oup.com", { exact: true }).nth(0),
     "link_45": page.getByRole("link").nth(45),
-    "span__22": page.getByText("()", { exact: true }),
+    "span__22": page.getByText("()", { exact: true }).nth(21),
     "span_67": page.locator("span").nth(0),
     "cell_117": page.getByRole("cell").nth(116),
     "row_70": page.getByRole("row").nth(69),
     "cell_118": page.getByRole("cell").nth(117),
-    "span_302_points": page.getByText("302 points", { exact: true }),
-    "link_azhenley": page.getByRole("link", { name: "azhenley", exact: true }),
-    "link_20_hours_ago": page.getByRole("link", { name: "20 hours ago", exact: true }),
+    "span_205_points": page.getByText("205 points", { exact: true }).nth(0),
+    "link_u1hcw9nx": page.getByRole("link", { name: "u1hcw9nx", exact: true }),
+    "link_6_hours_ago_4": page.getByRole("link", { name: "6 hours ago", exact: true }),
     "span_68": page.locator("span").nth(0),
     "span_69": page.locator("span").nth(0),
     "link_hide_22": page.getByRole("link", { name: "hide", exact: true }),
-    "link_101_comments": page.getByRole("link", { name: "101 comments", exact: true }),
-    "span_by_22": page.getByText("by | |", { exact: true }),
+    "link_112_comments": page.getByRole("link", { name: "112 comments", exact: true }),
+    "span_by_22": page.getByText("by | |", { exact: true }).nth(22),
     "cell_119": page.getByRole("cell").nth(118),
     "row_71": page.getByRole("row").nth(70),
     "row_72": page.getByRole("row").nth(71),
-    "span_24": page.getByText("24.", { exact: true }),
+    "span_24": page.getByText("24.", { exact: true }).nth(0),
     "cell_120": page.getByRole("cell").nth(119),
     "div_23": page.locator("div").nth(0),
     "link_46": page.getByRole("link").nth(46),
     "center_24": page.locator("center").nth(0),
     "cell_121": page.getByRole("cell").nth(120),
-    "link_tesla_killing_solar_roof_is_leaving_inst": page.getByRole("link", { name: "Tesla killing Solar Roof is leaving installers with six-figure losses", exact: true }),
-    "span_electrek_co": page.getByText("electrek.co", { exact: true }),
+    "link_making_a_python_interpreter_in_1024_byte": page.getByRole("link", { name: "Making a Python interpreter in 1024 bytes", exact: true }),
+    "span_austinhenley_com": page.getByText("austinhenley.com", { exact: true }).nth(0),
     "link_47": page.getByRole("link").nth(47),
-    "span__23": page.getByText("()", { exact: true }),
+    "span__23": page.getByText("()", { exact: true }).nth(22),
     "span_70": page.locator("span").nth(0),
     "cell_122": page.getByRole("cell").nth(121),
     "row_73": page.getByRole("row").nth(72),
     "cell_123": page.getByRole("cell").nth(122),
-    "span_7_points": page.getByText("7 points", { exact: true }),
-    "link_voxadam": page.getByRole("link", { name: "voxadam", exact: true }),
-    "link_24_minutes_ago": page.getByRole("link", { name: "24 minutes ago", exact: true }),
+    "span_305_points": page.getByText("305 points", { exact: true }).nth(0),
+    "link_azhenley": page.getByRole("link", { name: "azhenley", exact: true }),
+    "link_20_hours_ago": page.getByRole("link", { name: "20 hours ago", exact: true }),
     "span_71": page.locator("span").nth(0),
     "span_72": page.locator("span").nth(0),
     "link_hide_23": page.getByRole("link", { name: "hide", exact: true }),
-    "link_discuss_2": page.getByRole("link", { name: "discuss", exact: true }),
-    "span_by_23": page.getByText("by | |", { exact: true }),
+    "link_101_comments": page.getByRole("link", { name: "101 comments", exact: true }),
+    "span_by_23": page.getByText("by | |", { exact: true }).nth(23),
     "cell_124": page.getByRole("cell").nth(123),
     "row_74": page.getByRole("row").nth(73),
     "row_75": page.getByRole("row").nth(74),
-    "span_25": page.getByText("25.", { exact: true }),
+    "span_25": page.getByText("25.", { exact: true }).nth(0),
     "cell_125": page.getByRole("cell").nth(124),
     "div_24": page.locator("div").nth(0),
     "link_48": page.getByRole("link").nth(48),
     "center_25": page.locator("center").nth(0),
     "cell_126": page.getByRole("cell").nth(125),
-    "link_it_took_a_year_to_ship_webassembly_in_an": page.getByRole("link", { name: "It took a year to ship WebAssembly in Anubis", exact: true }),
-    "span_techaro_lol": page.getByText("techaro.lol", { exact: true }),
+    "link_show_hn_wg_admin_web_ui_for_an_existing_": page.getByRole("link", { name: "Show HN: Wg-admin – web UI for an existing WireGuard host", exact: true }),
+    "span_github_com_logimaxx": page.getByText("github.com/logimaxx", { exact: true }).nth(0),
     "link_49": page.getByRole("link").nth(49),
-    "span__24": page.getByText("()", { exact: true }),
+    "span__24": page.getByText("()", { exact: true }).nth(23),
     "span_73": page.locator("span").nth(0),
     "cell_127": page.getByRole("cell").nth(126),
     "row_76": page.getByRole("row").nth(75),
     "cell_128": page.getByRole("cell").nth(127),
-    "span_345_points": page.getByText("345 points", { exact: true }),
-    "link_xena": page.getByRole("link", { name: "xena", exact: true }),
-    "link_23_hours_ago": page.getByRole("link", { name: "23 hours ago", exact: true }),
+    "span_9_points": page.getByText("9 points", { exact: true }).nth(0),
+    "link_vsergione": page.getByRole("link", { name: "vsergione", exact: true }),
+    "link_3_hours_ago": page.getByRole("link", { name: "3 hours ago", exact: true }),
     "span_74": page.locator("span").nth(0),
     "span_75": page.locator("span").nth(0),
     "link_hide_24": page.getByRole("link", { name: "hide", exact: true }),
-    "link_178_comments": page.getByRole("link", { name: "178 comments", exact: true }),
-    "span_by_24": page.getByText("by | |", { exact: true }),
+    "link_2_comments_2": page.getByRole("link", { name: "2 comments", exact: true }),
+    "span_by_24": page.getByText("by | |", { exact: true }).nth(24),
     "cell_129": page.getByRole("cell").nth(128),
     "row_77": page.getByRole("row").nth(76),
     "row_78": page.getByRole("row").nth(77),
-    "span_26": page.getByText("26.", { exact: true }),
+    "span_26": page.getByText("26.", { exact: true }).nth(0),
     "cell_130": page.getByRole("cell").nth(129),
     "div_25": page.locator("div").nth(0),
     "link_50": page.getByRole("link").nth(50),
     "center_26": page.locator("center").nth(0),
     "cell_131": page.getByRole("cell").nth(130),
-    "link_ask_hn_how_do_you_manage_skills_files": page.getByRole("link", { name: "Ask HN: How do you manage skills files?", exact: true }),
+    "link_it_took_a_year_to_ship_webassembly_in_an": page.getByRole("link", { name: "It took a year to ship WebAssembly in Anubis", exact: true }),
+    "span_techaro_lol": page.getByText("techaro.lol", { exact: true }).nth(0),
+    "link_51": page.getByRole("link").nth(51),
+    "span__25": page.getByText("()", { exact: true }).nth(24),
     "span_76": page.locator("span").nth(0),
     "cell_132": page.getByRole("cell").nth(131),
     "row_79": page.getByRole("row").nth(78),
     "cell_133": page.getByRole("cell").nth(132),
-    "span_275_points": page.getByText("275 points", { exact: true }),
-    "link_imadtaieber": page.getByRole("link", { name: "imadtaieber", exact: true }),
-    "link_20_hours_ago_1": page.getByRole("link", { name: "20 hours ago", exact: true }),
+    "span_346_points": page.getByText("346 points", { exact: true }).nth(0),
+    "link_xena": page.getByRole("link", { name: "xena", exact: true }),
+    "link_23_hours_ago": page.getByRole("link", { name: "23 hours ago", exact: true }),
     "span_77": page.locator("span").nth(0),
     "span_78": page.locator("span").nth(0),
     "link_hide_25": page.getByRole("link", { name: "hide", exact: true }),
-    "link_250_comments": page.getByRole("link", { name: "250 comments", exact: true }),
-    "span_by_25": page.getByText("by | |", { exact: true }),
+    "link_179_comments": page.getByRole("link", { name: "179 comments", exact: true }),
+    "span_by_25": page.getByText("by | |", { exact: true }).nth(25),
     "cell_134": page.getByRole("cell").nth(133),
     "row_80": page.getByRole("row").nth(79),
     "row_81": page.getByRole("row").nth(80),
-    "span_27": page.getByText("27.", { exact: true }),
+    "span_27": page.getByText("27.", { exact: true }).nth(0),
     "cell_135": page.getByRole("cell").nth(134),
     "div_26": page.locator("div").nth(0),
-    "link_51": page.getByRole("link").nth(51),
+    "link_52": page.getByRole("link").nth(52),
     "center_27": page.locator("center").nth(0),
     "cell_136": page.getByRole("cell").nth(135),
-    "link_unified_arabic": page.getByRole("link", { name: "Unified Arabic", exact: true }),
-    "span_worksthatwork_com": page.getByText("worksthatwork.com", { exact: true }),
-    "link_52": page.getByRole("link").nth(52),
-    "span__25": page.getByText("()", { exact: true }),
+    "link_ask_hn_how_do_you_manage_skills_files": page.getByRole("link", { name: "Ask HN: How do you manage skills files?", exact: true }),
     "span_79": page.locator("span").nth(0),
     "cell_137": page.getByRole("cell").nth(136),
     "row_82": page.getByRole("row").nth(81),
     "cell_138": page.getByRole("cell").nth(137),
-    "span_106_points": page.getByText("106 points", { exact: true }),
-    "link_spacebuffer": page.getByRole("link", { name: "spacebuffer", exact: true }),
-    "link_13_hours_ago": page.getByRole("link", { name: "13 hours ago", exact: true }),
+    "span_277_points": page.getByText("277 points", { exact: true }).nth(0),
+    "link_imadtaieber": page.getByRole("link", { name: "imadtaieber", exact: true }),
+    "link_20_hours_ago_1": page.getByRole("link", { name: "20 hours ago", exact: true }),
     "span_80": page.locator("span").nth(0),
     "span_81": page.locator("span").nth(0),
     "link_hide_26": page.getByRole("link", { name: "hide", exact: true }),
-    "link_41_comments": page.getByRole("link", { name: "41 comments", exact: true }),
-    "span_by_26": page.getByText("by | |", { exact: true }),
+    "link_251_comments": page.getByRole("link", { name: "251 comments", exact: true }),
+    "span_by_26": page.getByText("by | |", { exact: true }).nth(26),
     "cell_139": page.getByRole("cell").nth(138),
     "row_83": page.getByRole("row").nth(82),
     "row_84": page.getByRole("row").nth(83),
-    "span_28": page.getByText("28.", { exact: true }),
+    "span_28": page.getByText("28.", { exact: true }).nth(0),
     "cell_140": page.getByRole("cell").nth(139),
     "div_27": page.locator("div").nth(0),
     "link_53": page.getByRole("link").nth(53),
     "center_28": page.locator("center").nth(0),
     "cell_141": page.getByRole("cell").nth(140),
-    "link_show_hn_wg_admin_web_ui_for_an_existing_": page.getByRole("link", { name: "Show HN: Wg-admin – web UI for an existing WireGuard host", exact: true }),
-    "span_github_com_logimaxx": page.getByText("github.com/logimaxx", { exact: true }),
+    "link_unified_arabic": page.getByRole("link", { name: "Unified Arabic", exact: true }),
+    "span_worksthatwork_com": page.getByText("worksthatwork.com", { exact: true }).nth(0),
     "link_54": page.getByRole("link").nth(54),
-    "span__26": page.getByText("()", { exact: true }),
+    "span__26": page.getByText("()", { exact: true }).nth(25),
     "span_82": page.locator("span").nth(0),
     "cell_142": page.getByRole("cell").nth(141),
     "row_85": page.getByRole("row").nth(84),
     "cell_143": page.getByRole("cell").nth(142),
-    "span_5_points": page.getByText("5 points", { exact: true }),
-    "link_vsergione": page.getByRole("link", { name: "vsergione", exact: true }),
-    "link_2_hours_ago_2": page.getByRole("link", { name: "2 hours ago", exact: true }),
+    "span_106_points": page.getByText("106 points", { exact: true }).nth(0),
+    "link_spacebuffer": page.getByRole("link", { name: "spacebuffer", exact: true }),
+    "link_13_hours_ago": page.getByRole("link", { name: "13 hours ago", exact: true }),
     "span_83": page.locator("span").nth(0),
     "span_84": page.locator("span").nth(0),
     "link_hide_27": page.getByRole("link", { name: "hide", exact: true }),
-    "link_2_comments_1": page.getByRole("link", { name: "2 comments", exact: true }),
-    "span_by_27": page.getByText("by | |", { exact: true }),
+    "link_41_comments": page.getByRole("link", { name: "41 comments", exact: true }),
+    "span_by_27": page.getByText("by | |", { exact: true }).nth(27),
     "cell_144": page.getByRole("cell").nth(143),
     "row_86": page.getByRole("row").nth(85),
     "row_87": page.getByRole("row").nth(86),
-    "span_29": page.getByText("29.", { exact: true }),
+    "span_29": page.getByText("29.", { exact: true }).nth(0),
     "cell_145": page.getByRole("cell").nth(144),
     "div_28": page.locator("div").nth(0),
     "link_55": page.getByRole("link").nth(55),
     "center_29": page.locator("center").nth(0),
     "cell_146": page.getByRole("cell").nth(145),
-    "link_i_connected_my_withings_body_to_home_ass": page.getByRole("link", { name: "I Connected My Withings Body+ to Home Assistant with an ESP32", exact: true }),
-    "span_didac_dev": page.getByText("didac.dev", { exact: true }),
+    "link_grapheneos_overhauled_default_apps_and_s": page.getByRole("link", { name: "GrapheneOS Overhauled Default Apps and Secure Clipboard", exact: true }),
+    "span_grapheneos_social": page.getByText("grapheneos.social", { exact: true }).nth(0),
     "link_56": page.getByRole("link").nth(56),
-    "span__27": page.getByText("()", { exact: true }),
+    "span__27": page.getByText("()", { exact: true }).nth(26),
     "span_85": page.locator("span").nth(0),
     "cell_147": page.getByRole("cell").nth(146),
     "row_88": page.getByRole("row").nth(87),
     "cell_148": page.getByRole("cell").nth(147),
-    "span_73_points": page.getByText("73 points", { exact: true }),
-    "link_sabatesduran": page.getByRole("link", { name: "sabatesduran", exact: true }),
-    "link_10_hours_ago_3": page.getByRole("link", { name: "10 hours ago", exact: true }),
+    "span_392_points": page.getByText("392 points", { exact: true }).nth(0),
+    "link_cider9986": page.getByRole("link", { name: "Cider9986", exact: true }),
+    "link_23_hours_ago_1": page.getByRole("link", { name: "23 hours ago", exact: true }),
     "span_86": page.locator("span").nth(0),
     "span_87": page.locator("span").nth(0),
     "link_hide_28": page.getByRole("link", { name: "hide", exact: true }),
-    "link_23_comments": page.getByRole("link", { name: "23 comments", exact: true }),
-    "span_by_28": page.getByText("by | |", { exact: true }),
+    "link_246_comments": page.getByRole("link", { name: "246 comments", exact: true }),
+    "span_by_28": page.getByText("by | |", { exact: true }).nth(28),
     "cell_149": page.getByRole("cell").nth(148),
     "row_89": page.getByRole("row").nth(88),
     "row_90": page.getByRole("row").nth(89),
-    "span_30": page.getByText("30.", { exact: true }),
+    "span_30": page.getByText("30.", { exact: true }).nth(0),
     "cell_150": page.getByRole("cell").nth(149),
     "div_29": page.locator("div").nth(0),
     "link_57": page.getByRole("link").nth(57),
     "center_30": page.locator("center").nth(0),
     "cell_151": page.getByRole("cell").nth(150),
-    "link_grapheneos_overhauled_default_apps_and_s": page.getByRole("link", { name: "GrapheneOS Overhauled Default Apps and Secure Clipboard", exact: true }),
-    "span_grapheneos_social": page.getByText("grapheneos.social", { exact: true }),
+    "link_i_connected_my_withings_body_to_home_ass": page.getByRole("link", { name: "I Connected My Withings Body+ to Home Assistant with an ESP32", exact: true }),
+    "span_didac_dev": page.getByText("didac.dev", { exact: true }).nth(0),
     "link_58": page.getByRole("link").nth(58),
-    "span__28": page.getByText("()", { exact: true }),
+    "span__28": page.getByText("()", { exact: true }).nth(27),
     "span_88": page.locator("span").nth(0),
     "cell_152": page.getByRole("cell").nth(151),
     "row_91": page.getByRole("row").nth(90),
     "cell_153": page.getByRole("cell").nth(152),
-    "span_389_points": page.getByText("389 points", { exact: true }),
-    "link_cider9986": page.getByRole("link", { name: "Cider9986", exact: true }),
-    "link_23_hours_ago_1": page.getByRole("link", { name: "23 hours ago", exact: true }),
+    "span_76_points": page.getByText("76 points", { exact: true }).nth(0),
+    "link_sabatesduran": page.getByRole("link", { name: "sabatesduran", exact: true }),
+    "link_10_hours_ago_3": page.getByRole("link", { name: "10 hours ago", exact: true }),
     "span_89": page.locator("span").nth(0),
     "span_90": page.locator("span").nth(0),
     "link_hide_29": page.getByRole("link", { name: "hide", exact: true }),
-    "link_246_comments": page.getByRole("link", { name: "246 comments", exact: true }),
-    "span_by_29": page.getByText("by | |", { exact: true }),
+    "link_24_comments": page.getByRole("link", { name: "24 comments", exact: true }),
+    "span_by_29": page.getByText("by | |", { exact: true }).nth(29),
     "cell_154": page.getByRole("cell").nth(153),
     "row_92": page.getByRole("row").nth(91),
     "row_93": page.getByRole("row").nth(92),
@@ -797,10 +797,10 @@ function locatorFor(page, id) {
     "link_legal": page.getByRole("link", { name: "Legal", exact: true }),
     "link_apply_to_yc": page.getByRole("link", { name: "Apply to YC", exact: true }),
     "link_contact": page.getByRole("link", { name: "Contact", exact: true }),
-    "span__29": page.getByText("| | | | | | |", { exact: true }),
+    "span__29": page.getByText("| | | | | | |", { exact: true }).nth(0),
     "br_1": page.locator("br").nth(0),
     "textbox": page.getByRole("textbox").nth(0),
-    "form_search": page.getByText("Search:", { exact: true }),
+    "form_search": page.getByText("Search:", { exact: true }).nth(0),
     "center_31": page.locator("center").nth(0),
     "cell_157": page.getByRole("cell").nth(158),
     "row_96": page.getByRole("row").nth(97),
@@ -1761,7 +1761,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_39_points",
+      "id": "span_50_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -1784,7 +1784,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "39 points"
+      "text": "50 points"
     },
     {
       "id": "link_rustywasm",
@@ -1813,7 +1813,7 @@ const FACTS = {
       "text": "rustywasm"
     },
     {
-      "id": "link_41_minutes_ago",
+      "id": "link_57_minutes_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -1836,7 +1836,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "41 minutes ago"
+      "text": "57 minutes ago"
     },
     {
       "id": "span_2",
@@ -1915,14 +1915,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_9_comments",
+      "id": "link_11_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 332,
         "y": 61,
-        "w": 51,
+        "w": 55,
         "h": 10
       },
       "styles": {
@@ -1938,7 +1938,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "9 comments"
+      "text": "11 comments"
     },
     {
       "id": "span_by",
@@ -1948,7 +1948,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 61,
-        "w": 248,
+        "w": 252,
         "h": 10
       },
       "styles": {
@@ -2396,7 +2396,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_296_points",
+      "id": "span_307_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -2419,7 +2419,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "296 points"
+      "text": "307 points"
     },
     {
       "id": "link_tosh",
@@ -2448,7 +2448,7 @@ const FACTS = {
       "text": "tosh"
     },
     {
-      "id": "link_5_hours_ago",
+      "id": "link_6_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -2471,7 +2471,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "5 hours ago"
+      "text": "6 hours ago"
     },
     {
       "id": "span_5",
@@ -2550,7 +2550,7 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_84_comments",
+      "id": "link_85_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -2573,7 +2573,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "84 comments"
+      "text": "85 comments"
     },
     {
       "id": "span_by_1",
@@ -3031,7 +3031,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_868_points",
+      "id": "span_877_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -3054,7 +3054,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "868 points"
+      "text": "877 points"
     },
     {
       "id": "link_sonicrocketman",
@@ -3185,7 +3185,7 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_216_comments",
+      "id": "link_219_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -3208,7 +3208,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "216 comments"
+      "text": "219 comments"
     },
     {
       "id": "span_by_2",
@@ -3463,14 +3463,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_simple_is_not_small",
+      "id": "link_tesla_killing_solar_roof_is_leaving_inst",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 146,
-        "w": 116,
+        "w": 377,
         "h": 15
       },
       "styles": {
@@ -3486,17 +3486,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Simple Is Not Small"
+      "text": "Tesla killing Solar Roof is leaving installers with six-figure losses"
     },
     {
-      "id": "span_jyn_dev",
+      "id": "span_electrek_co",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 258,
+        "x": 519,
         "y": 148,
-        "w": 34,
+        "w": 52,
         "h": 12
       },
       "styles": {
@@ -3512,7 +3512,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "jyn.dev"
+      "text": "electrek.co"
     },
     {
       "id": "link_8",
@@ -3520,9 +3520,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 258,
+        "x": 519,
         "y": 148,
-        "w": 34,
+        "w": 52,
         "h": 12
       },
       "styles": {
@@ -3545,9 +3545,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 252,
+        "x": 512,
         "y": 148,
-        "w": 44,
+        "w": 62,
         "h": 12
       },
       "styles": {
@@ -3573,7 +3573,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 146,
-        "w": 160,
+        "w": 439,
         "h": 15
       },
       "styles": {
@@ -3666,14 +3666,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_122_points",
+      "id": "span_39_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 163,
-        "w": 43,
+        "w": 38,
         "h": 10
       },
       "styles": {
@@ -3689,17 +3689,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "122 points"
+      "text": "39 points"
     },
     {
-      "id": "link_zdw",
+      "id": "link_voxadam",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 193,
+        "x": 188,
         "y": 163,
-        "w": 17,
+        "w": 38,
         "h": 10
       },
       "styles": {
@@ -3715,17 +3715,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "zdw"
+      "text": "voxadam"
     },
     {
-      "id": "link_6_hours_ago",
+      "id": "link_40_minutes_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 213,
+        "x": 229,
         "y": 163,
-        "w": 49,
+        "w": 64,
         "h": 10
       },
       "styles": {
@@ -3741,7 +3741,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "6 hours ago"
+      "text": "40 minutes ago"
     },
     {
       "id": "span_11",
@@ -3749,9 +3749,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 213,
+        "x": 229,
         "y": 163,
-        "w": 49,
+        "w": 64,
         "h": 10
       },
       "styles": {
@@ -3774,7 +3774,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 265,
+        "x": 295,
         "y": 163,
         "w": 0,
         "h": 10
@@ -3799,7 +3799,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 270,
+        "x": 300,
         "y": 163,
         "w": 18,
         "h": 10
@@ -3820,12 +3820,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_40_comments",
+      "id": "link_18_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 295,
+        "x": 325,
         "y": 163,
         "w": 56,
         "h": 10
@@ -3843,7 +3843,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "40 comments"
+      "text": "18 comments"
     },
     {
       "id": "span_by_3",
@@ -3853,7 +3853,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 163,
-        "w": 215,
+        "w": 246,
         "h": 10
       },
       "styles": {
@@ -4098,14 +4098,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_postgresql_19_interactive_tour",
+      "id": "link_methods_for_random_gradients",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 180,
-        "w": 185,
+        "w": 186,
         "h": 15
       },
       "styles": {
@@ -4121,17 +4121,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "PostgreSQL 19 Interactive Tour"
+      "text": "Methods for Random Gradients"
     },
     {
-      "id": "span_victoriametrics_com",
+      "id": "span_justinjay_wang",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 327,
+        "x": 328,
         "y": 182,
-        "w": 91,
+        "w": 66,
         "h": 12
       },
       "styles": {
@@ -4147,7 +4147,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "victoriametrics.com"
+      "text": "justinjay.wang"
     },
     {
       "id": "link_10",
@@ -4155,9 +4155,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 327,
+        "x": 328,
         "y": 182,
-        "w": 91,
+        "w": 66,
         "h": 12
       },
       "styles": {
@@ -4182,7 +4182,7 @@ const FACTS = {
       "box": {
         "x": 321,
         "y": 182,
-        "w": 101,
+        "w": 76,
         "h": 12
       },
       "styles": {
@@ -4208,7 +4208,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 180,
-        "w": 286,
+        "w": 262,
         "h": 15
       },
       "styles": {
@@ -4301,7 +4301,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_53_points",
+      "id": "span_13_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -4324,17 +4324,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "53 points"
+      "text": "13 points"
     },
     {
-      "id": "link_valyala",
+      "id": "link_nickswalker",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 188,
         "y": 197,
-        "w": 29,
+        "w": 48,
         "h": 10
       },
       "styles": {
@@ -4350,17 +4350,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "valyala"
+      "text": "nickswalker"
     },
     {
-      "id": "link_2_hours_ago",
+      "id": "link_1_hour_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 220,
+        "x": 239,
         "y": 197,
-        "w": 49,
+        "w": 45,
         "h": 10
       },
       "styles": {
@@ -4376,7 +4376,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "2 hours ago"
+      "text": "1 hour ago"
     },
     {
       "id": "span_14",
@@ -4384,9 +4384,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 220,
+        "x": 239,
         "y": 197,
-        "w": 49,
+        "w": 45,
         "h": 10
       },
       "styles": {
@@ -4409,7 +4409,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 272,
+        "x": 286,
         "y": 197,
         "w": 0,
         "h": 10
@@ -4434,7 +4434,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 277,
+        "x": 291,
         "y": 197,
         "w": 18,
         "h": 10
@@ -4455,14 +4455,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_10_comments",
+      "id": "link_2_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 302,
+        "x": 317,
         "y": 197,
-        "w": 56,
+        "w": 51,
         "h": 10
       },
       "styles": {
@@ -4478,7 +4478,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "10 comments"
+      "text": "2 comments"
     },
     {
       "id": "span_by_4",
@@ -4488,7 +4488,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 197,
-        "w": 223,
+        "w": 232,
         "h": 10
       },
       "styles": {
@@ -4733,14 +4733,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_c_is_not_a_low_level_language_2018",
+      "id": "link_simple_is_not_small",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 214,
-        "w": 229,
+        "w": 116,
         "h": 15
       },
       "styles": {
@@ -4756,17 +4756,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "C Is Not a Low-Level Language (2018)"
+      "text": "Simple Is Not Small"
     },
     {
-      "id": "span_acm_org",
+      "id": "span_jyn_dev",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 371,
+        "x": 258,
         "y": 216,
-        "w": 39,
+        "w": 34,
         "h": 12
       },
       "styles": {
@@ -4782,7 +4782,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "acm.org"
+      "text": "jyn.dev"
     },
     {
       "id": "link_12",
@@ -4790,9 +4790,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 371,
+        "x": 258,
         "y": 216,
-        "w": 39,
+        "w": 34,
         "h": 12
       },
       "styles": {
@@ -4815,9 +4815,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 364,
+        "x": 252,
         "y": 216,
-        "w": 49,
+        "w": 44,
         "h": 12
       },
       "styles": {
@@ -4843,7 +4843,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 214,
-        "w": 278,
+        "w": 160,
         "h": 15
       },
       "styles": {
@@ -4936,14 +4936,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_64_points",
+      "id": "span_127_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 231,
-        "w": 38,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -4959,17 +4959,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "64 points"
+      "text": "127 points"
     },
     {
-      "id": "link_tosh_1",
+      "id": "link_zdw",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 188,
+        "x": 193,
         "y": 231,
-        "w": 18,
+        "w": 17,
         "h": 10
       },
       "styles": {
@@ -4985,15 +4985,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "tosh"
+      "text": "zdw"
     },
     {
-      "id": "link_3_hours_ago",
+      "id": "link_6_hours_ago_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 208,
+        "x": 213,
         "y": 231,
         "w": 49,
         "h": 10
@@ -5011,7 +5011,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "3 hours ago"
+      "text": "6 hours ago"
     },
     {
       "id": "span_17",
@@ -5019,7 +5019,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 208,
+        "x": 213,
         "y": 231,
         "w": 49,
         "h": 10
@@ -5044,7 +5044,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 260,
+        "x": 265,
         "y": 231,
         "w": 0,
         "h": 10
@@ -5069,7 +5069,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 265,
+        "x": 270,
         "y": 231,
         "w": 18,
         "h": 10
@@ -5090,12 +5090,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_46_comments",
+      "id": "link_43_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 291,
+        "x": 295,
         "y": 231,
         "w": 56,
         "h": 10
@@ -5113,7 +5113,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "46 comments"
+      "text": "43 comments"
     },
     {
       "id": "span_by_5",
@@ -5123,7 +5123,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 231,
-        "w": 211,
+        "w": 215,
         "h": 10
       },
       "styles": {
@@ -5368,14 +5368,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_caltech_mathathon_first_hackathon_ever_d",
+      "id": "link_decoding_the_nec_v20_microcode",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 248,
-        "w": 475,
+        "w": 203,
         "h": 15
       },
       "styles": {
@@ -5391,17 +5391,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Caltech Mathathon – first hackathon ever devoted to research level mathematics"
+      "text": "Decoding the NEC V20 Microcode"
     },
     {
-      "id": "span_mathathonchallenge_com",
+      "id": "span_martypc_blogspot_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 617,
+        "x": 345,
         "y": 250,
-        "w": 119,
+        "w": 104,
         "h": 12
       },
       "styles": {
@@ -5417,7 +5417,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "mathathonchallenge.com"
+      "text": "martypc.blogspot.com"
     },
     {
       "id": "link_14",
@@ -5425,9 +5425,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 617,
+        "x": 345,
         "y": 250,
-        "w": 119,
+        "w": 104,
         "h": 12
       },
       "styles": {
@@ -5450,9 +5450,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 610,
+        "x": 338,
         "y": 250,
-        "w": 129,
+        "w": 114,
         "h": 12
       },
       "styles": {
@@ -5478,7 +5478,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 248,
-        "w": 604,
+        "w": 317,
         "h": 15
       },
       "styles": {
@@ -5571,14 +5571,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_180_points",
+      "id": "span_63_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 265,
-        "w": 43,
+        "w": 38,
         "h": 10
       },
       "styles": {
@@ -5594,17 +5594,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "180 points"
+      "text": "63 points"
     },
     {
-      "id": "link_astroanax",
+      "id": "link_mariuz",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 193,
+        "x": 188,
         "y": 265,
-        "w": 41,
+        "w": 28,
         "h": 10
       },
       "styles": {
@@ -5620,17 +5620,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "astroanax"
+      "text": "mariuz"
     },
     {
-      "id": "link_10_hours_ago",
+      "id": "link_5_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 237,
+        "x": 219,
         "y": 265,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -5646,7 +5646,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "10 hours ago"
+      "text": "5 hours ago"
     },
     {
       "id": "span_20",
@@ -5654,9 +5654,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 237,
+        "x": 219,
         "y": 265,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -5679,7 +5679,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 294,
+        "x": 271,
         "y": 265,
         "w": 0,
         "h": 10
@@ -5704,7 +5704,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 299,
+        "x": 276,
         "y": 265,
         "w": 18,
         "h": 10
@@ -5725,14 +5725,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_51_comments",
+      "id": "link_2_comments_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 324,
+        "x": 301,
         "y": 265,
-        "w": 56,
+        "w": 51,
         "h": 10
       },
       "styles": {
@@ -5748,7 +5748,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "51 comments"
+      "text": "2 comments"
     },
     {
       "id": "span_by_6",
@@ -5758,7 +5758,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 265,
-        "w": 245,
+        "w": 216,
         "h": 10
       },
       "styles": {
@@ -6003,14 +6003,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_the_dataflow_model_revisited",
+      "id": "link_caltech_mathathon_first_hackathon_ever_d",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 282,
-        "w": 177,
+        "w": 475,
         "h": 15
       },
       "styles": {
@@ -6026,17 +6026,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "The Dataflow Model Revisited"
+      "text": "Caltech Mathathon – first hackathon ever devoted to research level mathematics"
     },
     {
-      "id": "span_vldb_org",
+      "id": "span_mathathonchallenge_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 319,
+        "x": 617,
         "y": 284,
-        "w": 38,
+        "w": 119,
         "h": 12
       },
       "styles": {
@@ -6052,7 +6052,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "vldb.org"
+      "text": "mathathonchallenge.com"
     },
     {
       "id": "link_16",
@@ -6060,9 +6060,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 319,
+        "x": 617,
         "y": 284,
-        "w": 38,
+        "w": 119,
         "h": 12
       },
       "styles": {
@@ -6085,9 +6085,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 312,
+        "x": 610,
         "y": 284,
-        "w": 48,
+        "w": 129,
         "h": 12
       },
       "styles": {
@@ -6113,7 +6113,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 282,
-        "w": 225,
+        "w": 604,
         "h": 15
       },
       "styles": {
@@ -6206,14 +6206,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_51_points",
+      "id": "span_184_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 299,
-        "w": 38,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -6229,17 +6229,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "51 points"
+      "text": "184 points"
     },
     {
-      "id": "link_scott_s",
+      "id": "link_astroanax",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 188,
+        "x": 193,
         "y": 299,
-        "w": 30,
+        "w": 41,
         "h": 10
       },
       "styles": {
@@ -6255,17 +6255,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "scott_s"
+      "text": "astroanax"
     },
     {
-      "id": "link_4_hours_ago",
+      "id": "link_10_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 220,
+        "x": 237,
         "y": 299,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -6281,7 +6281,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "4 hours ago"
+      "text": "10 hours ago"
     },
     {
       "id": "span_23",
@@ -6289,9 +6289,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 220,
+        "x": 237,
         "y": 299,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -6314,7 +6314,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 272,
+        "x": 294,
         "y": 299,
         "w": 0,
         "h": 10
@@ -6339,7 +6339,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 277,
+        "x": 299,
         "y": 299,
         "w": 18,
         "h": 10
@@ -6360,12 +6360,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_10_comments_1",
+      "id": "link_52_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 303,
+        "x": 324,
         "y": 299,
         "w": 56,
         "h": 10
@@ -6383,7 +6383,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "10 comments"
+      "text": "52 comments"
     },
     {
       "id": "span_by_7",
@@ -6393,7 +6393,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 299,
-        "w": 223,
+        "w": 245,
         "h": 10
       },
       "styles": {
@@ -6638,14 +6638,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_decoding_the_nec_v20_microcode",
+      "id": "link_the_dataflow_model_revisited",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 316,
-        "w": 203,
+        "w": 177,
         "h": 15
       },
       "styles": {
@@ -6661,17 +6661,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Decoding the NEC V20 Microcode"
+      "text": "The Dataflow Model Revisited"
     },
     {
-      "id": "span_martypc_blogspot_com",
+      "id": "span_vldb_org",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 345,
+        "x": 319,
         "y": 318,
-        "w": 104,
+        "w": 38,
         "h": 12
       },
       "styles": {
@@ -6687,7 +6687,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "martypc.blogspot.com"
+      "text": "vldb.org"
     },
     {
       "id": "link_18",
@@ -6695,9 +6695,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 345,
+        "x": 319,
         "y": 318,
-        "w": 104,
+        "w": 38,
         "h": 12
       },
       "styles": {
@@ -6720,9 +6720,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 338,
+        "x": 312,
         "y": 318,
-        "w": 114,
+        "w": 48,
         "h": 12
       },
       "styles": {
@@ -6748,7 +6748,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 316,
-        "w": 317,
+        "w": 225,
         "h": 15
       },
       "styles": {
@@ -6841,7 +6841,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_56_points",
+      "id": "span_53_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -6864,17 +6864,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "56 points"
+      "text": "53 points"
     },
     {
-      "id": "link_mariuz",
+      "id": "link_scott_s",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 188,
         "y": 333,
-        "w": 28,
+        "w": 30,
         "h": 10
       },
       "styles": {
@@ -6890,15 +6890,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "mariuz"
+      "text": "scott_s"
     },
     {
-      "id": "link_5_hours_ago_1",
+      "id": "link_4_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 219,
+        "x": 220,
         "y": 333,
         "w": 49,
         "h": 10
@@ -6916,7 +6916,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "5 hours ago"
+      "text": "4 hours ago"
     },
     {
       "id": "span_26",
@@ -6924,7 +6924,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 219,
+        "x": 220,
         "y": 333,
         "w": 49,
         "h": 10
@@ -6949,7 +6949,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 271,
+        "x": 272,
         "y": 333,
         "w": 0,
         "h": 10
@@ -6974,7 +6974,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 276,
+        "x": 277,
         "y": 333,
         "w": 18,
         "h": 10
@@ -6995,14 +6995,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_2_comments",
+      "id": "link_11_comments_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 301,
+        "x": 303,
         "y": 333,
-        "w": 51,
+        "w": 55,
         "h": 10
       },
       "styles": {
@@ -7018,7 +7018,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "2 comments"
+      "text": "11 comments"
     },
     {
       "id": "span_by_8",
@@ -7028,7 +7028,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 333,
-        "w": 216,
+        "w": 223,
         "h": 10
       },
       "styles": {
@@ -7273,14 +7273,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_no_constitutional_right_to_clean_water_f",
+      "id": "link_postgresql_19_interactive_tour",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 350,
-        "w": 327,
+        "w": 185,
         "h": 15
       },
       "styles": {
@@ -7296,17 +7296,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "No constitutional right to clean water, federal court finds"
+      "text": "PostgreSQL 19 Interactive Tour"
     },
     {
-      "id": "span_usatoday_com",
+      "id": "span_victoriametrics_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 469,
+        "x": 327,
         "y": 352,
-        "w": 66,
+        "w": 91,
         "h": 12
       },
       "styles": {
@@ -7322,7 +7322,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "usatoday.com"
+      "text": "victoriametrics.com"
     },
     {
       "id": "link_20",
@@ -7330,9 +7330,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 469,
+        "x": 327,
         "y": 352,
-        "w": 66,
+        "w": 91,
         "h": 12
       },
       "styles": {
@@ -7355,9 +7355,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 463,
+        "x": 321,
         "y": 352,
-        "w": 76,
+        "w": 101,
         "h": 12
       },
       "styles": {
@@ -7383,7 +7383,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 350,
-        "w": 403,
+        "w": 286,
         "h": 15
       },
       "styles": {
@@ -7476,7 +7476,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_92_points",
+      "id": "span_58_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -7499,17 +7499,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "92 points"
+      "text": "58 points"
     },
     {
-      "id": "link_measurablefunc",
+      "id": "link_valyala",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 188,
         "y": 367,
-        "w": 66,
+        "w": 29,
         "h": 10
       },
       "styles": {
@@ -7525,17 +7525,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "measurablefunc"
+      "text": "valyala"
     },
     {
-      "id": "link_1_hour_ago",
+      "id": "link_2_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 257,
+        "x": 220,
         "y": 367,
-        "w": 45,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -7551,7 +7551,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "1 hour ago"
+      "text": "2 hours ago"
     },
     {
       "id": "span_29",
@@ -7559,9 +7559,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 257,
+        "x": 220,
         "y": 367,
-        "w": 45,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -7584,7 +7584,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 304,
+        "x": 272,
         "y": 367,
         "w": 0,
         "h": 10
@@ -7609,7 +7609,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 309,
+        "x": 277,
         "y": 367,
         "w": 18,
         "h": 10
@@ -7630,12 +7630,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_60_comments",
+      "id": "link_13_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 335,
+        "x": 302,
         "y": 367,
         "w": 56,
         "h": 10
@@ -7653,7 +7653,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "60 comments"
+      "text": "13 comments"
     },
     {
       "id": "span_by_9",
@@ -7663,7 +7663,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 367,
-        "w": 255,
+        "w": 223,
         "h": 10
       },
       "styles": {
@@ -7908,14 +7908,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_show_hn_homecat_design_your_backyard_off",
+      "id": "link_live_map_of_public_transport_in_belgium",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 384,
-        "w": 299,
+        "w": 230,
         "h": 15
       },
       "styles": {
@@ -7931,17 +7931,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Show HN: HomeCat – Design your backyard office"
+      "text": "Live map of public transport in Belgium"
     },
     {
-      "id": "span_myhomecat_com",
+      "id": "span_openbaarvervoerbelgie_be",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 441,
+        "x": 372,
         "y": 386,
-        "w": 78,
+        "w": 124,
         "h": 12
       },
       "styles": {
@@ -7957,7 +7957,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "myhomecat.com"
+      "text": "openbaarvervoerbelgie.be"
     },
     {
       "id": "link_22",
@@ -7965,9 +7965,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 441,
+        "x": 372,
         "y": 386,
-        "w": 78,
+        "w": 124,
         "h": 12
       },
       "styles": {
@@ -7990,9 +7990,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 434,
+        "x": 365,
         "y": 386,
-        "w": 88,
+        "w": 134,
         "h": 12
       },
       "styles": {
@@ -8018,7 +8018,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 384,
-        "w": 387,
+        "w": 364,
         "h": 15
       },
       "styles": {
@@ -8111,14 +8111,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_4_points",
+      "id": "span_163_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 401,
-        "w": 33,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -8134,17 +8134,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "4 points"
+      "text": "163 points"
     },
     {
-      "id": "link_dearilos",
+      "id": "link_coinfused",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 183,
+        "x": 193,
         "y": 401,
-        "w": 33,
+        "w": 40,
         "h": 10
       },
       "styles": {
@@ -8160,17 +8160,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "dearilos"
+      "text": "coinfused"
     },
     {
-      "id": "link_1_hour_ago_1",
+      "id": "link_10_hours_ago_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 218,
+        "x": 236,
         "y": 401,
-        "w": 45,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -8186,7 +8186,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "1 hour ago"
+      "text": "10 hours ago"
     },
     {
       "id": "span_32",
@@ -8194,9 +8194,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 218,
+        "x": 236,
         "y": 401,
-        "w": 45,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -8219,7 +8219,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 266,
+        "x": 293,
         "y": 401,
         "w": 0,
         "h": 10
@@ -8244,7 +8244,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 271,
+        "x": 298,
         "y": 401,
         "w": 18,
         "h": 10
@@ -8265,14 +8265,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_1_comment",
+      "id": "link_72_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 296,
+        "x": 323,
         "y": 401,
-        "w": 46,
+        "w": 56,
         "h": 10
       },
       "styles": {
@@ -8288,7 +8288,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "1 comment"
+      "text": "72 comments"
     },
     {
       "id": "span_by_10",
@@ -8298,7 +8298,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 401,
-        "w": 207,
+        "w": 244,
         "h": 10
       },
       "styles": {
@@ -8543,14 +8543,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_live_map_of_public_transport_in_belgium",
+      "id": "link_c_is_not_a_low_level_language_2018",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 418,
-        "w": 230,
+        "w": 229,
         "h": 15
       },
       "styles": {
@@ -8566,17 +8566,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Live map of public transport in Belgium"
+      "text": "C Is Not a Low-Level Language (2018)"
     },
     {
-      "id": "span_openbaarvervoerbelgie_be",
+      "id": "span_acm_org",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 372,
+        "x": 371,
         "y": 420,
-        "w": 124,
+        "w": 39,
         "h": 12
       },
       "styles": {
@@ -8592,7 +8592,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "openbaarvervoerbelgie.be"
+      "text": "acm.org"
     },
     {
       "id": "link_24",
@@ -8600,9 +8600,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 372,
+        "x": 371,
         "y": 420,
-        "w": 124,
+        "w": 39,
         "h": 12
       },
       "styles": {
@@ -8625,9 +8625,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 365,
+        "x": 364,
         "y": 420,
-        "w": 134,
+        "w": 49,
         "h": 12
       },
       "styles": {
@@ -8653,7 +8653,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 418,
-        "w": 364,
+        "w": 278,
         "h": 15
       },
       "styles": {
@@ -8746,14 +8746,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_161_points",
+      "id": "span_67_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 435,
-        "w": 43,
+        "w": 38,
         "h": 10
       },
       "styles": {
@@ -8769,17 +8769,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "161 points"
+      "text": "67 points"
     },
     {
-      "id": "link_coinfused",
+      "id": "link_tosh_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 193,
+        "x": 188,
         "y": 435,
-        "w": 40,
+        "w": 18,
         "h": 10
       },
       "styles": {
@@ -8795,17 +8795,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "coinfused"
+      "text": "tosh"
     },
     {
-      "id": "link_10_hours_ago_1",
+      "id": "link_4_hours_ago_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 236,
+        "x": 208,
         "y": 435,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -8821,7 +8821,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "10 hours ago"
+      "text": "4 hours ago"
     },
     {
       "id": "span_35",
@@ -8829,9 +8829,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 236,
+        "x": 208,
         "y": 435,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -8854,7 +8854,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 293,
+        "x": 260,
         "y": 435,
         "w": 0,
         "h": 10
@@ -8879,7 +8879,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 298,
+        "x": 265,
         "y": 435,
         "w": 18,
         "h": 10
@@ -8900,12 +8900,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_72_comments",
+      "id": "link_54_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 323,
+        "x": 291,
         "y": 435,
         "w": 56,
         "h": 10
@@ -8923,7 +8923,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "72 comments"
+      "text": "54 comments"
     },
     {
       "id": "span_by_11",
@@ -8933,7 +8933,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 435,
-        "w": 244,
+        "w": 211,
         "h": 10
       },
       "styles": {
@@ -9178,14 +9178,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_216m_spy_tvs_the_lg_smart_tv_problem_vid",
+      "id": "link_show_hn_homecat_design_your_backyard_off",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 452,
-        "w": 302,
+        "w": 299,
         "h": 15
       },
       "styles": {
@@ -9201,17 +9201,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "216M Spy TVs – The LG Smart TV Problem [video]"
+      "text": "Show HN: HomeCat – Design your backyard office"
     },
     {
-      "id": "span_youtube_com",
+      "id": "span_myhomecat_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 444,
+        "x": 441,
         "y": 454,
-        "w": 61,
+        "w": 78,
         "h": 12
       },
       "styles": {
@@ -9227,7 +9227,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "youtube.com"
+      "text": "myhomecat.com"
     },
     {
       "id": "link_26",
@@ -9235,9 +9235,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 444,
+        "x": 441,
         "y": 454,
-        "w": 61,
+        "w": 78,
         "h": 12
       },
       "styles": {
@@ -9260,9 +9260,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 438,
+        "x": 434,
         "y": 454,
-        "w": 71,
+        "w": 88,
         "h": 12
       },
       "styles": {
@@ -9288,7 +9288,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 452,
-        "w": 373,
+        "w": 387,
         "h": 15
       },
       "styles": {
@@ -9381,14 +9381,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_177_points",
+      "id": "span_6_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 469,
-        "w": 43,
+        "w": 33,
         "h": 10
       },
       "styles": {
@@ -9404,17 +9404,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "177 points"
+      "text": "6 points"
     },
     {
-      "id": "link_treve",
+      "id": "link_dearilos",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 193,
+        "x": 183,
         "y": 469,
-        "w": 21,
+        "w": 33,
         "h": 10
       },
       "styles": {
@@ -9430,17 +9430,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "treve"
+      "text": "dearilos"
     },
     {
-      "id": "link_18_hours_ago",
+      "id": "link_1_hour_ago_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 217,
+        "x": 218,
         "y": 469,
-        "w": 54,
+        "w": 45,
         "h": 10
       },
       "styles": {
@@ -9456,7 +9456,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "18 hours ago"
+      "text": "1 hour ago"
     },
     {
       "id": "span_38",
@@ -9464,9 +9464,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 217,
+        "x": 218,
         "y": 469,
-        "w": 54,
+        "w": 45,
         "h": 10
       },
       "styles": {
@@ -9489,7 +9489,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 274,
+        "x": 266,
         "y": 469,
         "w": 0,
         "h": 10
@@ -9514,7 +9514,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 279,
+        "x": 271,
         "y": 469,
         "w": 18,
         "h": 10
@@ -9535,14 +9535,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_552_comments",
+      "id": "link_3_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 304,
+        "x": 296,
         "y": 469,
-        "w": 61,
+        "w": 51,
         "h": 10
       },
       "styles": {
@@ -9558,7 +9558,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "552 comments"
+      "text": "3 comments"
     },
     {
       "id": "span_by_12",
@@ -9568,7 +9568,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 469,
-        "w": 230,
+        "w": 211,
         "h": 10
       },
       "styles": {
@@ -9813,14 +9813,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_whistle_synth",
+      "id": "link_216m_spy_tvs_the_lg_smart_tv_problem_vid",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 486,
-        "w": 81,
+        "w": 302,
         "h": 15
       },
       "styles": {
@@ -9836,17 +9836,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Whistle Synth"
+      "text": "216M Spy TVs – The LG Smart TV Problem [video]"
     },
     {
-      "id": "span_jefftk_com",
+      "id": "span_youtube_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 223,
+        "x": 444,
         "y": 488,
-        "w": 45,
+        "w": 61,
         "h": 12
       },
       "styles": {
@@ -9862,7 +9862,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "jefftk.com"
+      "text": "youtube.com"
     },
     {
       "id": "link_28",
@@ -9870,9 +9870,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 223,
+        "x": 444,
         "y": 488,
-        "w": 45,
+        "w": 61,
         "h": 12
       },
       "styles": {
@@ -9895,9 +9895,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 217,
+        "x": 438,
         "y": 488,
-        "w": 55,
+        "w": 71,
         "h": 12
       },
       "styles": {
@@ -9923,7 +9923,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 486,
-        "w": 137,
+        "w": 373,
         "h": 15
       },
       "styles": {
@@ -10016,14 +10016,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_36_points",
+      "id": "span_203_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 503,
-        "w": 38,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -10039,17 +10039,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "36 points"
+      "text": "203 points"
     },
     {
-      "id": "link_luu",
+      "id": "link_treve",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 188,
+        "x": 193,
         "y": 503,
-        "w": 12,
+        "w": 21,
         "h": 10
       },
       "styles": {
@@ -10065,17 +10065,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "luu"
+      "text": "treve"
     },
     {
-      "id": "link_6_hours_ago_1",
+      "id": "link_18_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 203,
+        "x": 217,
         "y": 503,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -10091,7 +10091,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "6 hours ago"
+      "text": "18 hours ago"
     },
     {
       "id": "span_41",
@@ -10099,9 +10099,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 203,
+        "x": 217,
         "y": 503,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -10124,7 +10124,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 255,
+        "x": 274,
         "y": 503,
         "w": 0,
         "h": 10
@@ -10149,7 +10149,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 260,
+        "x": 279,
         "y": 503,
         "w": 18,
         "h": 10
@@ -10170,14 +10170,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_11_comments",
+      "id": "link_564_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 285,
+        "x": 304,
         "y": 503,
-        "w": 55,
+        "w": 61,
         "h": 10
       },
       "styles": {
@@ -10193,7 +10193,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "11 comments"
+      "text": "564 comments"
     },
     {
       "id": "span_by_13",
@@ -10203,7 +10203,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 503,
-        "w": 205,
+        "w": 230,
         "h": 10
       },
       "styles": {
@@ -10448,14 +10448,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_speculative_decoding_in_vllm_on_amd_gpus",
+      "id": "link_bill_gates_tries_to_install_moviemaker_2",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 520,
-        "w": 270,
+        "w": 257,
         "h": 15
       },
       "styles": {
@@ -10471,17 +10471,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Speculative Decoding in vLLM on AMD GPUs"
+      "text": "Bill Gates tries to install MovieMaker (2003)"
     },
     {
-      "id": "span_vllm_ai",
+      "id": "span_techemails_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 412,
+        "x": 399,
         "y": 522,
-        "w": 30,
+        "w": 74,
         "h": 12
       },
       "styles": {
@@ -10497,7 +10497,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "vllm.ai"
+      "text": "techemails.com"
     },
     {
       "id": "link_30",
@@ -10505,9 +10505,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 412,
+        "x": 399,
         "y": 522,
-        "w": 30,
+        "w": 74,
         "h": 12
       },
       "styles": {
@@ -10530,9 +10530,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 405,
+        "x": 392,
         "y": 522,
-        "w": 40,
+        "w": 84,
         "h": 12
       },
       "styles": {
@@ -10558,7 +10558,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 520,
-        "w": 310,
+        "w": 341,
         "h": 15
       },
       "styles": {
@@ -10651,14 +10651,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_113_points",
+      "id": "span_221_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 537,
-        "w": 42,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -10674,17 +10674,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "113 points"
+      "text": "221 points"
     },
     {
-      "id": "link_ankitg12",
+      "id": "link_highfrequency",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 193,
         "y": 537,
-        "w": 35,
+        "w": 59,
         "h": 10
       },
       "styles": {
@@ -10700,17 +10700,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "ankitg12"
+      "text": "highfrequency"
     },
     {
-      "id": "link_10_hours_ago_2",
+      "id": "link_4_hours_ago_2",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 231,
+        "x": 255,
         "y": 537,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -10726,7 +10726,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "10 hours ago"
+      "text": "4 hours ago"
     },
     {
       "id": "span_44",
@@ -10734,9 +10734,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 231,
+        "x": 255,
         "y": 537,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -10759,7 +10759,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 288,
+        "x": 307,
         "y": 537,
         "w": 0,
         "h": 10
@@ -10784,7 +10784,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 293,
+        "x": 312,
         "y": 537,
         "w": 18,
         "h": 10
@@ -10805,14 +10805,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_40_comments_1",
+      "id": "link_152_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 318,
+        "x": 337,
         "y": 537,
-        "w": 56,
+        "w": 61,
         "h": 10
       },
       "styles": {
@@ -10828,7 +10828,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "40 comments"
+      "text": "152 comments"
     },
     {
       "id": "span_by_14",
@@ -10838,7 +10838,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 537,
-        "w": 239,
+        "w": 263,
         "h": 10
       },
       "styles": {
@@ -11083,14 +11083,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_academia_as_a_d_index_measuring_contest",
+      "id": "link_whistle_synth",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 554,
-        "w": 248,
+        "w": 81,
         "h": 15
       },
       "styles": {
@@ -11106,17 +11106,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Academia as a d-index measuring contest"
+      "text": "Whistle Synth"
     },
     {
-      "id": "span_kevinmunger_substack_com",
+      "id": "span_jefftk_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 390,
+        "x": 223,
         "y": 556,
-        "w": 129,
+        "w": 45,
         "h": 12
       },
       "styles": {
@@ -11132,7 +11132,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "kevinmunger.substack.com"
+      "text": "jefftk.com"
     },
     {
       "id": "link_32",
@@ -11140,9 +11140,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 390,
+        "x": 223,
         "y": 556,
-        "w": 129,
+        "w": 45,
         "h": 12
       },
       "styles": {
@@ -11165,9 +11165,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 384,
+        "x": 217,
         "y": 556,
-        "w": 139,
+        "w": 55,
         "h": 12
       },
       "styles": {
@@ -11193,7 +11193,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 554,
-        "w": 387,
+        "w": 137,
         "h": 15
       },
       "styles": {
@@ -11286,7 +11286,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_12_points",
+      "id": "span_39_points_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -11309,17 +11309,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "12 points"
+      "text": "39 points"
     },
     {
-      "id": "link_surprisetalk",
+      "id": "link_luu",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 188,
         "y": 571,
-        "w": 48,
+        "w": 12,
         "h": 10
       },
       "styles": {
@@ -11335,15 +11335,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "surprisetalk"
+      "text": "luu"
     },
     {
-      "id": "link_2_hours_ago_1",
+      "id": "link_6_hours_ago_2",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 239,
+        "x": 203,
         "y": 571,
         "w": 49,
         "h": 10
@@ -11361,7 +11361,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "2 hours ago"
+      "text": "6 hours ago"
     },
     {
       "id": "span_47",
@@ -11369,7 +11369,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 239,
+        "x": 203,
         "y": 571,
         "w": 49,
         "h": 10
@@ -11394,7 +11394,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 290,
+        "x": 255,
         "y": 571,
         "w": 0,
         "h": 10
@@ -11419,7 +11419,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 295,
+        "x": 260,
         "y": 571,
         "w": 18,
         "h": 10
@@ -11440,14 +11440,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_discuss",
+      "id": "link_11_comments_2",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 321,
+        "x": 285,
         "y": 571,
-        "w": 31,
+        "w": 55,
         "h": 10
       },
       "styles": {
@@ -11463,7 +11463,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "discuss"
+      "text": "11 comments"
     },
     {
       "id": "span_by_15",
@@ -11473,7 +11473,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 571,
-        "w": 216,
+        "w": 205,
         "h": 10
       },
       "styles": {
@@ -11718,14 +11718,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_de_brainrot_vacations",
+      "id": "link_academia_as_a_d_index_measuring_contest",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 588,
-        "w": 129,
+        "w": 248,
         "h": 15
       },
       "styles": {
@@ -11741,17 +11741,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "De-Brainrot Vacations"
+      "text": "Academia as a d-index measuring contest"
     },
     {
-      "id": "span_devz_cl",
+      "id": "span_kevinmunger_substack_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 271,
+        "x": 390,
         "y": 590,
-        "w": 33,
+        "w": 129,
         "h": 12
       },
       "styles": {
@@ -11767,7 +11767,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "devz.cl"
+      "text": "kevinmunger.substack.com"
     },
     {
       "id": "link_34",
@@ -11775,9 +11775,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 271,
+        "x": 390,
         "y": 590,
-        "w": 33,
+        "w": 129,
         "h": 12
       },
       "styles": {
@@ -11800,9 +11800,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 265,
+        "x": 384,
         "y": 590,
-        "w": 43,
+        "w": 139,
         "h": 12
       },
       "styles": {
@@ -11828,7 +11828,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 588,
-        "w": 173,
+        "w": 387,
         "h": 15
       },
       "styles": {
@@ -11921,38 +11921,12 @@ const FACTS = {
       }
     },
     {
-      "id": "span_428_points",
+      "id": "span_16_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
-        "y": 605,
-        "w": 43,
-        "h": 10
-      },
-      "styles": {
-        "color": "rgb(130, 130, 130)",
-        "background-color": "rgba(0, 0, 0, 0)",
-        "font-size": "9.33333px",
-        "font-family": "Verdana, Geneva, sans-serif",
-        "font-weight": "400",
-        "display": "inline",
-        "visibility": "visible",
-        "opacity": "1",
-        "border-radius": "0px",
-        "border-width": "0px",
-        "text-align": "start"
-      },
-      "text": "428 points"
-    },
-    {
-      "id": "link_danielvz",
-      "visible": true,
-      "disabled": false,
-      "canDisable": false,
-      "box": {
-        "x": 193,
         "y": 605,
         "w": 38,
         "h": 10
@@ -11970,15 +11944,41 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "DanielVZ"
+      "text": "16 points"
     },
     {
-      "id": "link_6_hours_ago_2",
+      "id": "link_surprisetalk",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 234,
+        "x": 188,
+        "y": 605,
+        "w": 48,
+        "h": 10
+      },
+      "styles": {
+        "color": "rgb(130, 130, 130)",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "font-size": "9.33333px",
+        "font-family": "Verdana, Geneva, sans-serif",
+        "font-weight": "400",
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1",
+        "border-radius": "0px",
+        "border-width": "0px",
+        "text-align": "start"
+      },
+      "text": "surprisetalk"
+    },
+    {
+      "id": "link_2_hours_ago_1",
+      "visible": true,
+      "disabled": false,
+      "canDisable": false,
+      "box": {
+        "x": 239,
         "y": 605,
         "w": 49,
         "h": 10
@@ -11996,7 +11996,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "6 hours ago"
+      "text": "2 hours ago"
     },
     {
       "id": "span_50",
@@ -12004,7 +12004,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 234,
+        "x": 239,
         "y": 605,
         "w": 49,
         "h": 10
@@ -12029,7 +12029,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 286,
+        "x": 290,
         "y": 605,
         "w": 0,
         "h": 10
@@ -12054,7 +12054,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 291,
+        "x": 295,
         "y": 605,
         "w": 18,
         "h": 10
@@ -12075,14 +12075,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_176_comments",
+      "id": "link_discuss",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 317,
+        "x": 321,
         "y": 605,
-        "w": 61,
+        "w": 31,
         "h": 10
       },
       "styles": {
@@ -12098,7 +12098,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "176 comments"
+      "text": "discuss"
     },
     {
       "id": "span_by_16",
@@ -12108,7 +12108,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 605,
-        "w": 242,
+        "w": 216,
         "h": 10
       },
       "styles": {
@@ -12353,14 +12353,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_smartphone_makers_don_t_bother_to_comply",
+      "id": "link_speculative_decoding_in_vllm_on_amd_gpus",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 622,
-        "w": 457,
+        "w": 270,
         "h": 15
       },
       "styles": {
@@ -12376,17 +12376,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Smartphone makers don't bother to comply with EU repairability requirements"
+      "text": "Speculative Decoding in vLLM on AMD GPUs"
     },
     {
-      "id": "span_theregister_com",
+      "id": "span_vllm_ai",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 599,
+        "x": 412,
         "y": 624,
-        "w": 73,
+        "w": 30,
         "h": 12
       },
       "styles": {
@@ -12402,7 +12402,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "theregister.com"
+      "text": "vllm.ai"
     },
     {
       "id": "link_36",
@@ -12410,9 +12410,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 599,
+        "x": 412,
         "y": 624,
-        "w": 73,
+        "w": 30,
         "h": 12
       },
       "styles": {
@@ -12435,9 +12435,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 593,
+        "x": 405,
         "y": 624,
-        "w": 83,
+        "w": 40,
         "h": 12
       },
       "styles": {
@@ -12463,7 +12463,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 622,
-        "w": 540,
+        "w": 310,
         "h": 15
       },
       "styles": {
@@ -12556,14 +12556,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_240_points",
+      "id": "span_117_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 639,
-        "w": 43,
+        "w": 42,
         "h": 10
       },
       "styles": {
@@ -12579,17 +12579,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "240 points"
+      "text": "117 points"
     },
     {
-      "id": "link_mdp2021",
+      "id": "link_ankitg12",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 193,
         "y": 639,
-        "w": 39,
+        "w": 35,
         "h": 10
       },
       "styles": {
@@ -12605,17 +12605,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "mdp2021"
+      "text": "ankitg12"
     },
     {
-      "id": "link_7_hours_ago",
+      "id": "link_10_hours_ago_2",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 235,
+        "x": 231,
         "y": 639,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -12631,7 +12631,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "7 hours ago"
+      "text": "10 hours ago"
     },
     {
       "id": "span_53",
@@ -12639,9 +12639,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 235,
+        "x": 231,
         "y": 639,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -12664,7 +12664,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 287,
+        "x": 288,
         "y": 639,
         "w": 0,
         "h": 10
@@ -12689,7 +12689,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 292,
+        "x": 293,
         "y": 639,
         "w": 18,
         "h": 10
@@ -12710,14 +12710,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_132_comments",
+      "id": "link_40_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 317,
+        "x": 318,
         "y": 639,
-        "w": 61,
+        "w": 56,
         "h": 10
       },
       "styles": {
@@ -12733,7 +12733,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "132 comments"
+      "text": "40 comments"
     },
     {
       "id": "span_by_17",
@@ -12743,7 +12743,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 639,
-        "w": 243,
+        "w": 239,
         "h": 10
       },
       "styles": {
@@ -12988,14 +12988,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_methods_for_random_gradients",
+      "id": "link_de_brainrot_vacations",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 656,
-        "w": 186,
+        "w": 129,
         "h": 15
       },
       "styles": {
@@ -13011,17 +13011,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Methods for Random Gradients"
+      "text": "De-Brainrot Vacations"
     },
     {
-      "id": "span_justinjay_wang",
+      "id": "span_devz_cl",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 328,
+        "x": 271,
         "y": 658,
-        "w": 66,
+        "w": 33,
         "h": 12
       },
       "styles": {
@@ -13037,7 +13037,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "justinjay.wang"
+      "text": "devz.cl"
     },
     {
       "id": "link_38",
@@ -13045,9 +13045,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 328,
+        "x": 271,
         "y": 658,
-        "w": 66,
+        "w": 33,
         "h": 12
       },
       "styles": {
@@ -13070,9 +13070,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 321,
+        "x": 265,
         "y": 658,
-        "w": 76,
+        "w": 43,
         "h": 12
       },
       "styles": {
@@ -13098,7 +13098,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 656,
-        "w": 262,
+        "w": 173,
         "h": 15
       },
       "styles": {
@@ -13191,14 +13191,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_4_points_1",
+      "id": "span_437_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 673,
-        "w": 33,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -13214,17 +13214,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "4 points"
+      "text": "437 points"
     },
     {
-      "id": "link_nickswalker",
+      "id": "link_danielvz",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 183,
+        "x": 193,
         "y": 673,
-        "w": 48,
+        "w": 38,
         "h": 10
       },
       "styles": {
@@ -13240,17 +13240,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "nickswalker"
+      "text": "DanielVZ"
     },
     {
-      "id": "link_1_hour_ago_2",
+      "id": "link_6_hours_ago_3",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 234,
         "y": 673,
-        "w": 45,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -13266,7 +13266,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "1 hour ago"
+      "text": "6 hours ago"
     },
     {
       "id": "span_56",
@@ -13276,7 +13276,7 @@ const FACTS = {
       "box": {
         "x": 234,
         "y": 673,
-        "w": 45,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -13299,7 +13299,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 281,
+        "x": 286,
         "y": 673,
         "w": 0,
         "h": 10
@@ -13324,7 +13324,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 286,
+        "x": 291,
         "y": 673,
         "w": 18,
         "h": 10
@@ -13345,14 +13345,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_discuss_1",
+      "id": "link_176_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 311,
+        "x": 317,
         "y": 673,
-        "w": 31,
+        "w": 61,
         "h": 10
       },
       "styles": {
@@ -13368,7 +13368,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "discuss"
+      "text": "176 comments"
     },
     {
       "id": "span_by_18",
@@ -13378,7 +13378,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 673,
-        "w": 207,
+        "w": 242,
         "h": 10
       },
       "styles": {
@@ -13623,14 +13623,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_splash_free_urinals_2025",
+      "id": "link_smartphone_makers_don_t_bother_to_comply",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 690,
-        "w": 153,
+        "w": 457,
         "h": 15
       },
       "styles": {
@@ -13646,17 +13646,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Splash-free urinals (2025)"
+      "text": "Smartphone makers don't bother to comply with EU repairability requirements"
     },
     {
-      "id": "span_oup_com",
+      "id": "span_theregister_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 295,
+        "x": 599,
         "y": 692,
-        "w": 41,
+        "w": 73,
         "h": 12
       },
       "styles": {
@@ -13672,7 +13672,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "oup.com"
+      "text": "theregister.com"
     },
     {
       "id": "link_40",
@@ -13680,9 +13680,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 295,
+        "x": 599,
         "y": 692,
-        "w": 41,
+        "w": 73,
         "h": 12
       },
       "styles": {
@@ -13705,9 +13705,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 289,
+        "x": 593,
         "y": 692,
-        "w": 51,
+        "w": 83,
         "h": 12
       },
       "styles": {
@@ -13733,7 +13733,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 690,
-        "w": 204,
+        "w": 540,
         "h": 15
       },
       "styles": {
@@ -13826,7 +13826,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_198_points",
+      "id": "span_246_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -13849,17 +13849,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "198 points"
+      "text": "246 points"
     },
     {
-      "id": "link_u1hcw9nx",
+      "id": "link_mdp2021",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 193,
         "y": 707,
-        "w": 42,
+        "w": 39,
         "h": 10
       },
       "styles": {
@@ -13875,15 +13875,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "u1hcw9nx"
+      "text": "mdp2021"
     },
     {
-      "id": "link_6_hours_ago_3",
+      "id": "link_8_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 238,
+        "x": 235,
         "y": 707,
         "w": 49,
         "h": 10
@@ -13901,7 +13901,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "6 hours ago"
+      "text": "8 hours ago"
     },
     {
       "id": "span_59",
@@ -13909,7 +13909,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 238,
+        "x": 235,
         "y": 707,
         "w": 49,
         "h": 10
@@ -13934,7 +13934,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 290,
+        "x": 287,
         "y": 707,
         "w": 0,
         "h": 10
@@ -13959,7 +13959,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 295,
+        "x": 292,
         "y": 707,
         "w": 18,
         "h": 10
@@ -13980,12 +13980,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_106_comments",
+      "id": "link_136_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 320,
+        "x": 317,
         "y": 707,
         "w": 61,
         "h": 10
@@ -14003,7 +14003,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "106 comments"
+      "text": "136 comments"
     },
     {
       "id": "span_by_19",
@@ -14013,7 +14013,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 707,
-        "w": 246,
+        "w": 243,
         "h": 10
       },
       "styles": {
@@ -14461,7 +14461,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_68_points",
+      "id": "span_70_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -14484,7 +14484,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "68 points"
+      "text": "70 points"
     },
     {
       "id": "link_muti",
@@ -15019,7 +15019,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_268_points",
+      "id": "span_272_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -15042,7 +15042,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "268 points"
+      "text": "272 points"
     },
     {
       "id": "link_jmpman",
@@ -15071,7 +15071,7 @@ const FACTS = {
       "text": "jmpman"
     },
     {
-      "id": "link_18_hours_ago_1",
+      "id": "link_19_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -15094,7 +15094,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "18 hours ago"
+      "text": "19 hours ago"
     },
     {
       "id": "span_65",
@@ -15173,7 +15173,7 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_146_comments",
+      "id": "link_147_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -15196,7 +15196,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "146 comments"
+      "text": "147 comments"
     },
     {
       "id": "span_by_21",
@@ -15451,14 +15451,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_making_a_python_interpreter_in_1024_byte",
+      "id": "link_splash_free_urinals_2025",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 792,
-        "w": 247,
+        "w": 153,
         "h": 15
       },
       "styles": {
@@ -15474,17 +15474,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Making a Python interpreter in 1024 bytes"
+      "text": "Splash-free urinals (2025)"
     },
     {
-      "id": "span_austinhenley_com",
+      "id": "span_oup_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 389,
+        "x": 295,
         "y": 794,
-        "w": 82,
+        "w": 41,
         "h": 12
       },
       "styles": {
@@ -15500,7 +15500,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "austinhenley.com"
+      "text": "oup.com"
     },
     {
       "id": "link_45",
@@ -15508,9 +15508,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 389,
+        "x": 295,
         "y": 794,
-        "w": 82,
+        "w": 41,
         "h": 12
       },
       "styles": {
@@ -15533,9 +15533,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 382,
+        "x": 289,
         "y": 794,
-        "w": 92,
+        "w": 51,
         "h": 12
       },
       "styles": {
@@ -15561,7 +15561,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 792,
-        "w": 339,
+        "w": 204,
         "h": 15
       },
       "styles": {
@@ -15654,7 +15654,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_302_points",
+      "id": "span_205_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -15677,17 +15677,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "302 points"
+      "text": "205 points"
     },
     {
-      "id": "link_azhenley",
+      "id": "link_u1hcw9nx",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 193,
         "y": 809,
-        "w": 37,
+        "w": 42,
         "h": 10
       },
       "styles": {
@@ -15703,17 +15703,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "azhenley"
+      "text": "u1hcw9nx"
     },
     {
-      "id": "link_20_hours_ago",
+      "id": "link_6_hours_ago_4",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 233,
+        "x": 238,
         "y": 809,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -15729,7 +15729,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "20 hours ago"
+      "text": "6 hours ago"
     },
     {
       "id": "span_68",
@@ -15737,9 +15737,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 233,
+        "x": 238,
         "y": 809,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -15808,12 +15808,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_101_comments",
+      "id": "link_112_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 321,
+        "x": 320,
         "y": 809,
         "w": 61,
         "h": 10
@@ -15831,7 +15831,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "101 comments"
+      "text": "112 comments"
     },
     {
       "id": "span_by_22",
@@ -15841,7 +15841,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 809,
-        "w": 247,
+        "w": 245,
         "h": 10
       },
       "styles": {
@@ -16086,14 +16086,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_tesla_killing_solar_roof_is_leaving_inst",
+      "id": "link_making_a_python_interpreter_in_1024_byte",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 826,
-        "w": 377,
+        "w": 247,
         "h": 15
       },
       "styles": {
@@ -16109,17 +16109,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Tesla killing Solar Roof is leaving installers with six-figure losses"
+      "text": "Making a Python interpreter in 1024 bytes"
     },
     {
-      "id": "span_electrek_co",
+      "id": "span_austinhenley_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 519,
+        "x": 389,
         "y": 828,
-        "w": 52,
+        "w": 82,
         "h": 12
       },
       "styles": {
@@ -16135,7 +16135,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "electrek.co"
+      "text": "austinhenley.com"
     },
     {
       "id": "link_47",
@@ -16143,9 +16143,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 519,
+        "x": 389,
         "y": 828,
-        "w": 52,
+        "w": 82,
         "h": 12
       },
       "styles": {
@@ -16168,9 +16168,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 512,
+        "x": 382,
         "y": 828,
-        "w": 62,
+        "w": 92,
         "h": 12
       },
       "styles": {
@@ -16196,7 +16196,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 826,
-        "w": 439,
+        "w": 339,
         "h": 15
       },
       "styles": {
@@ -16289,14 +16289,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_7_points",
+      "id": "span_305_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 843,
-        "w": 33,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -16312,17 +16312,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "7 points"
+      "text": "305 points"
     },
     {
-      "id": "link_voxadam",
+      "id": "link_azhenley",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 183,
+        "x": 193,
         "y": 843,
-        "w": 38,
+        "w": 37,
         "h": 10
       },
       "styles": {
@@ -16338,17 +16338,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "voxadam"
+      "text": "azhenley"
     },
     {
-      "id": "link_24_minutes_ago",
+      "id": "link_20_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 224,
+        "x": 233,
         "y": 843,
-        "w": 64,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -16364,7 +16364,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "24 minutes ago"
+      "text": "20 hours ago"
     },
     {
       "id": "span_71",
@@ -16372,9 +16372,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 224,
+        "x": 233,
         "y": 843,
-        "w": 64,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -16443,14 +16443,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_discuss_2",
+      "id": "link_101_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 320,
+        "x": 321,
         "y": 843,
-        "w": 31,
+        "w": 61,
         "h": 10
       },
       "styles": {
@@ -16466,7 +16466,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "discuss"
+      "text": "101 comments"
     },
     {
       "id": "span_by_23",
@@ -16476,7 +16476,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 843,
-        "w": 216,
+        "w": 247,
         "h": 10
       },
       "styles": {
@@ -16721,14 +16721,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_it_took_a_year_to_ship_webassembly_in_an",
+      "id": "link_show_hn_wg_admin_web_ui_for_an_existing_",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 860,
-        "w": 266,
+        "w": 364,
         "h": 15
       },
       "styles": {
@@ -16744,17 +16744,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "It took a year to ship WebAssembly in Anubis"
+      "text": "Show HN: Wg-admin – web UI for an existing WireGuard host"
     },
     {
-      "id": "span_techaro_lol",
+      "id": "span_github_com_logimaxx",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 408,
+        "x": 506,
         "y": 862,
-        "w": 49,
+        "w": 97,
         "h": 12
       },
       "styles": {
@@ -16770,7 +16770,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "techaro.lol"
+      "text": "github.com/logimaxx"
     },
     {
       "id": "link_49",
@@ -16778,9 +16778,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 408,
+        "x": 506,
         "y": 862,
-        "w": 49,
+        "w": 97,
         "h": 12
       },
       "styles": {
@@ -16803,9 +16803,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 402,
+        "x": 500,
         "y": 862,
-        "w": 59,
+        "w": 107,
         "h": 12
       },
       "styles": {
@@ -16831,7 +16831,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 860,
-        "w": 326,
+        "w": 472,
         "h": 15
       },
       "styles": {
@@ -16924,14 +16924,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_345_points",
+      "id": "span_9_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 877,
-        "w": 43,
+        "w": 33,
         "h": 10
       },
       "styles": {
@@ -16947,17 +16947,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "345 points"
+      "text": "9 points"
     },
     {
-      "id": "link_xena",
+      "id": "link_vsergione",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 193,
+        "x": 183,
         "y": 877,
-        "w": 20,
+        "w": 40,
         "h": 10
       },
       "styles": {
@@ -16973,17 +16973,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "xena"
+      "text": "vsergione"
     },
     {
-      "id": "link_23_hours_ago",
+      "id": "link_3_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 216,
+        "x": 226,
         "y": 877,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -16999,7 +16999,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "23 hours ago"
+      "text": "3 hours ago"
     },
     {
       "id": "span_74",
@@ -17007,9 +17007,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 216,
+        "x": 226,
         "y": 877,
-        "w": 54,
+        "w": 49,
         "h": 10
       },
       "styles": {
@@ -17032,7 +17032,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 273,
+        "x": 278,
         "y": 877,
         "w": 0,
         "h": 10
@@ -17057,7 +17057,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 278,
+        "x": 283,
         "y": 877,
         "w": 18,
         "h": 10
@@ -17078,14 +17078,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_178_comments",
+      "id": "link_2_comments_2",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 304,
+        "x": 308,
         "y": 877,
-        "w": 61,
+        "w": 51,
         "h": 10
       },
       "styles": {
@@ -17101,7 +17101,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "178 comments"
+      "text": "2 comments"
     },
     {
       "id": "span_by_24",
@@ -17111,7 +17111,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 877,
-        "w": 229,
+        "w": 224,
         "h": 10
       },
       "styles": {
@@ -17356,14 +17356,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_ask_hn_how_do_you_manage_skills_files",
+      "id": "link_it_took_a_year_to_ship_webassembly_in_an",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 894,
-        "w": 242,
+        "w": 266,
         "h": 15
       },
       "styles": {
@@ -17379,7 +17379,84 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Ask HN: How do you manage skills files?"
+      "text": "It took a year to ship WebAssembly in Anubis"
+    },
+    {
+      "id": "span_techaro_lol",
+      "visible": true,
+      "disabled": false,
+      "canDisable": false,
+      "box": {
+        "x": 408,
+        "y": 896,
+        "w": 49,
+        "h": 12
+      },
+      "styles": {
+        "color": "rgb(130, 130, 130)",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "font-size": "10.6667px",
+        "font-family": "Verdana, Geneva, sans-serif",
+        "font-weight": "400",
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1",
+        "border-radius": "0px",
+        "border-width": "0px",
+        "text-align": "start"
+      },
+      "text": "techaro.lol"
+    },
+    {
+      "id": "link_51",
+      "visible": true,
+      "disabled": false,
+      "canDisable": false,
+      "box": {
+        "x": 408,
+        "y": 896,
+        "w": 49,
+        "h": 12
+      },
+      "styles": {
+        "color": "rgb(130, 130, 130)",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "font-size": "10.6667px",
+        "font-family": "Verdana, Geneva, sans-serif",
+        "font-weight": "400",
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1",
+        "border-radius": "0px",
+        "border-width": "0px",
+        "text-align": "start"
+      }
+    },
+    {
+      "id": "span__25",
+      "visible": true,
+      "disabled": false,
+      "canDisable": false,
+      "box": {
+        "x": 402,
+        "y": 896,
+        "w": 59,
+        "h": 12
+      },
+      "styles": {
+        "color": "rgb(130, 130, 130)",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "font-size": "10.6667px",
+        "font-family": "Verdana, Geneva, sans-serif",
+        "font-weight": "400",
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1",
+        "border-radius": "0px",
+        "border-width": "0px",
+        "text-align": "start"
+      },
+      "text": "()"
     },
     {
       "id": "span_76",
@@ -17389,7 +17466,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 894,
-        "w": 242,
+        "w": 326,
         "h": 15
       },
       "styles": {
@@ -17482,7 +17559,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_275_points",
+      "id": "span_346_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -17505,17 +17582,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "275 points"
+      "text": "346 points"
     },
     {
-      "id": "link_imadtaieber",
+      "id": "link_xena",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 193,
         "y": 911,
-        "w": 49,
+        "w": 20,
         "h": 10
       },
       "styles": {
@@ -17531,15 +17608,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "imadtaieber"
+      "text": "xena"
     },
     {
-      "id": "link_20_hours_ago_1",
+      "id": "link_23_hours_ago",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 245,
+        "x": 216,
         "y": 911,
         "w": 54,
         "h": 10
@@ -17557,7 +17634,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "20 hours ago"
+      "text": "23 hours ago"
     },
     {
       "id": "span_77",
@@ -17565,7 +17642,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 245,
+        "x": 216,
         "y": 911,
         "w": 54,
         "h": 10
@@ -17590,7 +17667,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 302,
+        "x": 273,
         "y": 911,
         "w": 0,
         "h": 10
@@ -17615,7 +17692,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 307,
+        "x": 278,
         "y": 911,
         "w": 18,
         "h": 10
@@ -17636,12 +17713,12 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_250_comments",
+      "id": "link_179_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 332,
+        "x": 304,
         "y": 911,
         "w": 61,
         "h": 10
@@ -17659,7 +17736,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "250 comments"
+      "text": "179 comments"
     },
     {
       "id": "span_by_25",
@@ -17669,7 +17746,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 911,
-        "w": 258,
+        "w": 229,
         "h": 10
       },
       "styles": {
@@ -17839,7 +17916,7 @@ const FACTS = {
       }
     },
     {
-      "id": "link_51",
+      "id": "link_52",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -17914,14 +17991,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_unified_arabic",
+      "id": "link_ask_hn_how_do_you_manage_skills_files",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 928,
-        "w": 82,
+        "w": 242,
         "h": 15
       },
       "styles": {
@@ -17937,84 +18014,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Unified Arabic"
-    },
-    {
-      "id": "span_worksthatwork_com",
-      "visible": true,
-      "disabled": false,
-      "canDisable": false,
-      "box": {
-        "x": 224,
-        "y": 930,
-        "w": 91,
-        "h": 12
-      },
-      "styles": {
-        "color": "rgb(130, 130, 130)",
-        "background-color": "rgba(0, 0, 0, 0)",
-        "font-size": "10.6667px",
-        "font-family": "Verdana, Geneva, sans-serif",
-        "font-weight": "400",
-        "display": "inline",
-        "visibility": "visible",
-        "opacity": "1",
-        "border-radius": "0px",
-        "border-width": "0px",
-        "text-align": "start"
-      },
-      "text": "worksthatwork.com"
-    },
-    {
-      "id": "link_52",
-      "visible": true,
-      "disabled": false,
-      "canDisable": false,
-      "box": {
-        "x": 224,
-        "y": 930,
-        "w": 91,
-        "h": 12
-      },
-      "styles": {
-        "color": "rgb(130, 130, 130)",
-        "background-color": "rgba(0, 0, 0, 0)",
-        "font-size": "10.6667px",
-        "font-family": "Verdana, Geneva, sans-serif",
-        "font-weight": "400",
-        "display": "inline",
-        "visibility": "visible",
-        "opacity": "1",
-        "border-radius": "0px",
-        "border-width": "0px",
-        "text-align": "start"
-      }
-    },
-    {
-      "id": "span__25",
-      "visible": true,
-      "disabled": false,
-      "canDisable": false,
-      "box": {
-        "x": 218,
-        "y": 930,
-        "w": 101,
-        "h": 12
-      },
-      "styles": {
-        "color": "rgb(130, 130, 130)",
-        "background-color": "rgba(0, 0, 0, 0)",
-        "font-size": "10.6667px",
-        "font-family": "Verdana, Geneva, sans-serif",
-        "font-weight": "400",
-        "display": "inline",
-        "visibility": "visible",
-        "opacity": "1",
-        "border-radius": "0px",
-        "border-width": "0px",
-        "text-align": "start"
-      },
-      "text": "()"
+      "text": "Ask HN: How do you manage skills files?"
     },
     {
       "id": "span_79",
@@ -18024,7 +18024,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 928,
-        "w": 184,
+        "w": 242,
         "h": 15
       },
       "styles": {
@@ -18117,7 +18117,7 @@ const FACTS = {
       }
     },
     {
-      "id": "span_106_points",
+      "id": "span_277_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -18140,10 +18140,10 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "106 points"
+      "text": "277 points"
     },
     {
-      "id": "link_spacebuffer",
+      "id": "link_imadtaieber",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -18166,10 +18166,10 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "spacebuffer"
+      "text": "imadtaieber"
     },
     {
-      "id": "link_13_hours_ago",
+      "id": "link_20_hours_ago_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
@@ -18192,7 +18192,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "13 hours ago"
+      "text": "20 hours ago"
     },
     {
       "id": "span_80",
@@ -18271,14 +18271,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_41_comments",
+      "id": "link_251_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 332,
         "y": 945,
-        "w": 56,
+        "w": 61,
         "h": 10
       },
       "styles": {
@@ -18294,7 +18294,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "41 comments"
+      "text": "251 comments"
     },
     {
       "id": "span_by_26",
@@ -18304,7 +18304,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 945,
-        "w": 253,
+        "w": 258,
         "h": 10
       },
       "styles": {
@@ -18549,14 +18549,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_show_hn_wg_admin_web_ui_for_an_existing_",
+      "id": "link_unified_arabic",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 962,
-        "w": 364,
+        "w": 82,
         "h": 15
       },
       "styles": {
@@ -18572,17 +18572,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Show HN: Wg-admin – web UI for an existing WireGuard host"
+      "text": "Unified Arabic"
     },
     {
-      "id": "span_github_com_logimaxx",
+      "id": "span_worksthatwork_com",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 506,
+        "x": 224,
         "y": 964,
-        "w": 97,
+        "w": 91,
         "h": 12
       },
       "styles": {
@@ -18598,7 +18598,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "github.com/logimaxx"
+      "text": "worksthatwork.com"
     },
     {
       "id": "link_54",
@@ -18606,9 +18606,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 506,
+        "x": 224,
         "y": 964,
-        "w": 97,
+        "w": 91,
         "h": 12
       },
       "styles": {
@@ -18631,9 +18631,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 500,
+        "x": 218,
         "y": 964,
-        "w": 107,
+        "w": 101,
         "h": 12
       },
       "styles": {
@@ -18659,7 +18659,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 962,
-        "w": 472,
+        "w": 184,
         "h": 15
       },
       "styles": {
@@ -18752,14 +18752,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_5_points",
+      "id": "span_106_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 979,
-        "w": 33,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -18775,41 +18775,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "5 points"
+      "text": "106 points"
     },
     {
-      "id": "link_vsergione",
+      "id": "link_spacebuffer",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 183,
-        "y": 979,
-        "w": 40,
-        "h": 10
-      },
-      "styles": {
-        "color": "rgb(130, 130, 130)",
-        "background-color": "rgba(0, 0, 0, 0)",
-        "font-size": "9.33333px",
-        "font-family": "Verdana, Geneva, sans-serif",
-        "font-weight": "400",
-        "display": "inline",
-        "visibility": "visible",
-        "opacity": "1",
-        "border-radius": "0px",
-        "border-width": "0px",
-        "text-align": "start"
-      },
-      "text": "vsergione"
-    },
-    {
-      "id": "link_2_hours_ago_2",
-      "visible": true,
-      "disabled": false,
-      "canDisable": false,
-      "box": {
-        "x": 226,
+        "x": 193,
         "y": 979,
         "w": 49,
         "h": 10
@@ -18827,7 +18801,33 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "2 hours ago"
+      "text": "spacebuffer"
+    },
+    {
+      "id": "link_13_hours_ago",
+      "visible": true,
+      "disabled": false,
+      "canDisable": false,
+      "box": {
+        "x": 245,
+        "y": 979,
+        "w": 54,
+        "h": 10
+      },
+      "styles": {
+        "color": "rgb(130, 130, 130)",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "font-size": "9.33333px",
+        "font-family": "Verdana, Geneva, sans-serif",
+        "font-weight": "400",
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1",
+        "border-radius": "0px",
+        "border-width": "0px",
+        "text-align": "start"
+      },
+      "text": "13 hours ago"
     },
     {
       "id": "span_83",
@@ -18835,9 +18835,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 226,
+        "x": 245,
         "y": 979,
-        "w": 49,
+        "w": 54,
         "h": 10
       },
       "styles": {
@@ -18860,7 +18860,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 278,
+        "x": 302,
         "y": 979,
         "w": 0,
         "h": 10
@@ -18885,7 +18885,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 283,
+        "x": 307,
         "y": 979,
         "w": 18,
         "h": 10
@@ -18906,14 +18906,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_2_comments_1",
+      "id": "link_41_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 308,
+        "x": 332,
         "y": 979,
-        "w": 51,
+        "w": 56,
         "h": 10
       },
       "styles": {
@@ -18929,7 +18929,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "2 comments"
+      "text": "41 comments"
     },
     {
       "id": "span_by_27",
@@ -18939,7 +18939,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 979,
-        "w": 224,
+        "w": 253,
         "h": 10
       },
       "styles": {
@@ -19184,14 +19184,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_i_connected_my_withings_body_to_home_ass",
+      "id": "link_grapheneos_overhauled_default_apps_and_s",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 996,
-        "w": 392,
+        "w": 363,
         "h": 15
       },
       "styles": {
@@ -19207,17 +19207,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "I Connected My Withings Body+ to Home Assistant with an ESP32"
+      "text": "GrapheneOS Overhauled Default Apps and Secure Clipboard"
     },
     {
-      "id": "span_didac_dev",
+      "id": "span_grapheneos_social",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 534,
+        "x": 505,
         "y": 998,
-        "w": 46,
+        "w": 87,
         "h": 12
       },
       "styles": {
@@ -19233,7 +19233,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "didac.dev"
+      "text": "grapheneos.social"
     },
     {
       "id": "link_56",
@@ -19241,9 +19241,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 534,
+        "x": 505,
         "y": 998,
-        "w": 46,
+        "w": 87,
         "h": 12
       },
       "styles": {
@@ -19266,9 +19266,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 528,
+        "x": 498,
         "y": 998,
-        "w": 56,
+        "w": 97,
         "h": 12
       },
       "styles": {
@@ -19294,7 +19294,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 996,
-        "w": 448,
+        "w": 460,
         "h": 15
       },
       "styles": {
@@ -19387,14 +19387,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_73_points",
+      "id": "span_392_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 1013,
-        "w": 38,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -19410,17 +19410,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "73 points"
+      "text": "392 points"
     },
     {
-      "id": "link_sabatesduran",
+      "id": "link_cider9986",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 188,
+        "x": 193,
         "y": 1013,
-        "w": 57,
+        "w": 43,
         "h": 10
       },
       "styles": {
@@ -19436,15 +19436,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "sabatesduran"
+      "text": "Cider9986"
     },
     {
-      "id": "link_10_hours_ago_3",
+      "id": "link_23_hours_ago_1",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 247,
+        "x": 239,
         "y": 1013,
         "w": 54,
         "h": 10
@@ -19462,7 +19462,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "10 hours ago"
+      "text": "23 hours ago"
     },
     {
       "id": "span_86",
@@ -19470,7 +19470,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 247,
+        "x": 239,
         "y": 1013,
         "w": 54,
         "h": 10
@@ -19495,7 +19495,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 304,
+        "x": 296,
         "y": 1013,
         "w": 0,
         "h": 10
@@ -19520,7 +19520,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 309,
+        "x": 301,
         "y": 1013,
         "w": 18,
         "h": 10
@@ -19541,14 +19541,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_23_comments",
+      "id": "link_246_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 335,
+        "x": 326,
         "y": 1013,
-        "w": 56,
+        "w": 61,
         "h": 10
       },
       "styles": {
@@ -19564,7 +19564,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "23 comments"
+      "text": "246 comments"
     },
     {
       "id": "span_by_28",
@@ -19574,7 +19574,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 1013,
-        "w": 255,
+        "w": 252,
         "h": 10
       },
       "styles": {
@@ -19819,14 +19819,14 @@ const FACTS = {
       }
     },
     {
-      "id": "link_grapheneos_overhauled_default_apps_and_s",
+      "id": "link_i_connected_my_withings_body_to_home_ass",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 1030,
-        "w": 363,
+        "w": 392,
         "h": 15
       },
       "styles": {
@@ -19842,17 +19842,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "GrapheneOS Overhauled Default Apps and Secure Clipboard"
+      "text": "I Connected My Withings Body+ to Home Assistant with an ESP32"
     },
     {
-      "id": "span_grapheneos_social",
+      "id": "span_didac_dev",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 505,
+        "x": 534,
         "y": 1032,
-        "w": 87,
+        "w": 46,
         "h": 12
       },
       "styles": {
@@ -19868,7 +19868,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "grapheneos.social"
+      "text": "didac.dev"
     },
     {
       "id": "link_58",
@@ -19876,9 +19876,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 505,
+        "x": 534,
         "y": 1032,
-        "w": 87,
+        "w": 46,
         "h": 12
       },
       "styles": {
@@ -19901,9 +19901,9 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 498,
+        "x": 528,
         "y": 1032,
-        "w": 97,
+        "w": 56,
         "h": 12
       },
       "styles": {
@@ -19929,7 +19929,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 1030,
-        "w": 460,
+        "w": 448,
         "h": 15
       },
       "styles": {
@@ -20022,14 +20022,14 @@ const FACTS = {
       }
     },
     {
-      "id": "span_389_points",
+      "id": "span_76_points",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
         "x": 135,
         "y": 1047,
-        "w": 43,
+        "w": 38,
         "h": 10
       },
       "styles": {
@@ -20045,17 +20045,17 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "389 points"
+      "text": "76 points"
     },
     {
-      "id": "link_cider9986",
+      "id": "link_sabatesduran",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 193,
+        "x": 188,
         "y": 1047,
-        "w": 43,
+        "w": 57,
         "h": 10
       },
       "styles": {
@@ -20071,15 +20071,15 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "Cider9986"
+      "text": "sabatesduran"
     },
     {
-      "id": "link_23_hours_ago_1",
+      "id": "link_10_hours_ago_3",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 239,
+        "x": 247,
         "y": 1047,
         "w": 54,
         "h": 10
@@ -20097,7 +20097,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "23 hours ago"
+      "text": "10 hours ago"
     },
     {
       "id": "span_89",
@@ -20105,7 +20105,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 239,
+        "x": 247,
         "y": 1047,
         "w": 54,
         "h": 10
@@ -20130,7 +20130,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 296,
+        "x": 304,
         "y": 1047,
         "w": 0,
         "h": 10
@@ -20155,7 +20155,7 @@ const FACTS = {
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 301,
+        "x": 309,
         "y": 1047,
         "w": 18,
         "h": 10
@@ -20176,14 +20176,14 @@ const FACTS = {
       "text": "hide"
     },
     {
-      "id": "link_246_comments",
+      "id": "link_24_comments",
       "visible": true,
       "disabled": false,
       "canDisable": false,
       "box": {
-        "x": 326,
+        "x": 335,
         "y": 1047,
-        "w": 61,
+        "w": 56,
         "h": 10
       },
       "styles": {
@@ -20199,7 +20199,7 @@ const FACTS = {
         "border-width": "0px",
         "text-align": "start"
       },
-      "text": "246 comments"
+      "text": "24 comments"
     },
     {
       "id": "span_by_29",
@@ -20209,7 +20209,7 @@ const FACTS = {
       "box": {
         "x": 135,
         "y": 1047,
-        "w": 252,
+        "w": 255,
         "h": 10
       },
       "styles": {
@@ -21274,11 +21274,11 @@ const FACTS = {
     ],
     [
       "span_2",
-      "link_41_minutes_ago"
+      "link_57_minutes_ago"
     ],
     [
       "span_by",
-      "span_39_points"
+      "span_50_points"
     ],
     [
       "span_by",
@@ -21298,7 +21298,7 @@ const FACTS = {
     ],
     [
       "span_by",
-      "link_9_comments"
+      "link_11_comments"
     ],
     [
       "cell_9",
@@ -21362,11 +21362,11 @@ const FACTS = {
     ],
     [
       "span_5",
-      "link_5_hours_ago"
+      "link_6_hours_ago"
     ],
     [
       "span_by_1",
-      "span_296_points"
+      "span_307_points"
     ],
     [
       "span_by_1",
@@ -21386,7 +21386,7 @@ const FACTS = {
     ],
     [
       "span_by_1",
-      "link_84_comments"
+      "link_85_comments"
     ],
     [
       "cell_14",
@@ -21454,7 +21454,7 @@ const FACTS = {
     ],
     [
       "span_by_2",
-      "span_868_points"
+      "span_877_points"
     ],
     [
       "span_by_2",
@@ -21474,7 +21474,7 @@ const FACTS = {
     ],
     [
       "span_by_2",
-      "link_216_comments"
+      "link_219_comments"
     ],
     [
       "cell_19",
@@ -21506,7 +21506,7 @@ const FACTS = {
     ],
     [
       "link_8",
-      "span_jyn_dev"
+      "span_electrek_co"
     ],
     [
       "span__4",
@@ -21514,7 +21514,7 @@ const FACTS = {
     ],
     [
       "span_10",
-      "link_simple_is_not_small"
+      "link_tesla_killing_solar_roof_is_leaving_inst"
     ],
     [
       "span_10",
@@ -21538,15 +21538,15 @@ const FACTS = {
     ],
     [
       "span_11",
-      "link_6_hours_ago"
+      "link_40_minutes_ago"
     ],
     [
       "span_by_3",
-      "span_122_points"
+      "span_39_points"
     ],
     [
       "span_by_3",
-      "link_zdw"
+      "link_voxadam"
     ],
     [
       "span_by_3",
@@ -21562,7 +21562,7 @@ const FACTS = {
     ],
     [
       "span_by_3",
-      "link_40_comments"
+      "link_18_comments"
     ],
     [
       "cell_24",
@@ -21594,7 +21594,7 @@ const FACTS = {
     ],
     [
       "link_10",
-      "span_victoriametrics_com"
+      "span_justinjay_wang"
     ],
     [
       "span__5",
@@ -21602,7 +21602,7 @@ const FACTS = {
     ],
     [
       "span_13",
-      "link_postgresql_19_interactive_tour"
+      "link_methods_for_random_gradients"
     ],
     [
       "span_13",
@@ -21626,15 +21626,15 @@ const FACTS = {
     ],
     [
       "span_14",
-      "link_2_hours_ago"
+      "link_1_hour_ago"
     ],
     [
       "span_by_4",
-      "span_53_points"
+      "span_13_points"
     ],
     [
       "span_by_4",
-      "link_valyala"
+      "link_nickswalker"
     ],
     [
       "span_by_4",
@@ -21650,7 +21650,7 @@ const FACTS = {
     ],
     [
       "span_by_4",
-      "link_10_comments"
+      "link_2_comments"
     ],
     [
       "cell_29",
@@ -21682,7 +21682,7 @@ const FACTS = {
     ],
     [
       "link_12",
-      "span_acm_org"
+      "span_jyn_dev"
     ],
     [
       "span__6",
@@ -21690,7 +21690,7 @@ const FACTS = {
     ],
     [
       "span_16",
-      "link_c_is_not_a_low_level_language_2018"
+      "link_simple_is_not_small"
     ],
     [
       "span_16",
@@ -21714,15 +21714,15 @@ const FACTS = {
     ],
     [
       "span_17",
-      "link_3_hours_ago"
+      "link_6_hours_ago_1"
     ],
     [
       "span_by_5",
-      "span_64_points"
+      "span_127_points"
     ],
     [
       "span_by_5",
-      "link_tosh_1"
+      "link_zdw"
     ],
     [
       "span_by_5",
@@ -21738,7 +21738,7 @@ const FACTS = {
     ],
     [
       "span_by_5",
-      "link_46_comments"
+      "link_43_comments"
     ],
     [
       "cell_34",
@@ -21770,7 +21770,7 @@ const FACTS = {
     ],
     [
       "link_14",
-      "span_mathathonchallenge_com"
+      "span_martypc_blogspot_com"
     ],
     [
       "span__7",
@@ -21778,7 +21778,7 @@ const FACTS = {
     ],
     [
       "span_19",
-      "link_caltech_mathathon_first_hackathon_ever_d"
+      "link_decoding_the_nec_v20_microcode"
     ],
     [
       "span_19",
@@ -21802,15 +21802,15 @@ const FACTS = {
     ],
     [
       "span_20",
-      "link_10_hours_ago"
+      "link_5_hours_ago"
     ],
     [
       "span_by_6",
-      "span_180_points"
+      "span_63_points"
     ],
     [
       "span_by_6",
-      "link_astroanax"
+      "link_mariuz"
     ],
     [
       "span_by_6",
@@ -21826,7 +21826,7 @@ const FACTS = {
     ],
     [
       "span_by_6",
-      "link_51_comments"
+      "link_2_comments_1"
     ],
     [
       "cell_39",
@@ -21858,7 +21858,7 @@ const FACTS = {
     ],
     [
       "link_16",
-      "span_vldb_org"
+      "span_mathathonchallenge_com"
     ],
     [
       "span__8",
@@ -21866,7 +21866,7 @@ const FACTS = {
     ],
     [
       "span_22",
-      "link_the_dataflow_model_revisited"
+      "link_caltech_mathathon_first_hackathon_ever_d"
     ],
     [
       "span_22",
@@ -21890,15 +21890,15 @@ const FACTS = {
     ],
     [
       "span_23",
-      "link_4_hours_ago"
+      "link_10_hours_ago"
     ],
     [
       "span_by_7",
-      "span_51_points"
+      "span_184_points"
     ],
     [
       "span_by_7",
-      "link_scott_s"
+      "link_astroanax"
     ],
     [
       "span_by_7",
@@ -21914,7 +21914,7 @@ const FACTS = {
     ],
     [
       "span_by_7",
-      "link_10_comments_1"
+      "link_52_comments"
     ],
     [
       "cell_44",
@@ -21946,7 +21946,7 @@ const FACTS = {
     ],
     [
       "link_18",
-      "span_martypc_blogspot_com"
+      "span_vldb_org"
     ],
     [
       "span__9",
@@ -21954,7 +21954,7 @@ const FACTS = {
     ],
     [
       "span_25",
-      "link_decoding_the_nec_v20_microcode"
+      "link_the_dataflow_model_revisited"
     ],
     [
       "span_25",
@@ -21978,15 +21978,15 @@ const FACTS = {
     ],
     [
       "span_26",
-      "link_5_hours_ago_1"
+      "link_4_hours_ago"
     ],
     [
       "span_by_8",
-      "span_56_points"
+      "span_53_points"
     ],
     [
       "span_by_8",
-      "link_mariuz"
+      "link_scott_s"
     ],
     [
       "span_by_8",
@@ -22002,7 +22002,7 @@ const FACTS = {
     ],
     [
       "span_by_8",
-      "link_2_comments"
+      "link_11_comments_1"
     ],
     [
       "cell_49",
@@ -22034,7 +22034,7 @@ const FACTS = {
     ],
     [
       "link_20",
-      "span_usatoday_com"
+      "span_victoriametrics_com"
     ],
     [
       "span__10",
@@ -22042,7 +22042,7 @@ const FACTS = {
     ],
     [
       "span_28",
-      "link_no_constitutional_right_to_clean_water_f"
+      "link_postgresql_19_interactive_tour"
     ],
     [
       "span_28",
@@ -22066,15 +22066,15 @@ const FACTS = {
     ],
     [
       "span_29",
-      "link_1_hour_ago"
+      "link_2_hours_ago"
     ],
     [
       "span_by_9",
-      "span_92_points"
+      "span_58_points"
     ],
     [
       "span_by_9",
-      "link_measurablefunc"
+      "link_valyala"
     ],
     [
       "span_by_9",
@@ -22090,7 +22090,7 @@ const FACTS = {
     ],
     [
       "span_by_9",
-      "link_60_comments"
+      "link_13_comments"
     ],
     [
       "cell_54",
@@ -22122,7 +22122,7 @@ const FACTS = {
     ],
     [
       "link_22",
-      "span_myhomecat_com"
+      "span_openbaarvervoerbelgie_be"
     ],
     [
       "span__11",
@@ -22130,7 +22130,7 @@ const FACTS = {
     ],
     [
       "span_31",
-      "link_show_hn_homecat_design_your_backyard_off"
+      "link_live_map_of_public_transport_in_belgium"
     ],
     [
       "span_31",
@@ -22154,15 +22154,15 @@ const FACTS = {
     ],
     [
       "span_32",
-      "link_1_hour_ago_1"
+      "link_10_hours_ago_1"
     ],
     [
       "span_by_10",
-      "span_4_points"
+      "span_163_points"
     ],
     [
       "span_by_10",
-      "link_dearilos"
+      "link_coinfused"
     ],
     [
       "span_by_10",
@@ -22178,7 +22178,7 @@ const FACTS = {
     ],
     [
       "span_by_10",
-      "link_1_comment"
+      "link_72_comments"
     ],
     [
       "cell_59",
@@ -22210,7 +22210,7 @@ const FACTS = {
     ],
     [
       "link_24",
-      "span_openbaarvervoerbelgie_be"
+      "span_acm_org"
     ],
     [
       "span__12",
@@ -22218,7 +22218,7 @@ const FACTS = {
     ],
     [
       "span_34",
-      "link_live_map_of_public_transport_in_belgium"
+      "link_c_is_not_a_low_level_language_2018"
     ],
     [
       "span_34",
@@ -22242,15 +22242,15 @@ const FACTS = {
     ],
     [
       "span_35",
-      "link_10_hours_ago_1"
+      "link_4_hours_ago_1"
     ],
     [
       "span_by_11",
-      "span_161_points"
+      "span_67_points"
     ],
     [
       "span_by_11",
-      "link_coinfused"
+      "link_tosh_1"
     ],
     [
       "span_by_11",
@@ -22266,7 +22266,7 @@ const FACTS = {
     ],
     [
       "span_by_11",
-      "link_72_comments"
+      "link_54_comments"
     ],
     [
       "cell_64",
@@ -22298,7 +22298,7 @@ const FACTS = {
     ],
     [
       "link_26",
-      "span_youtube_com"
+      "span_myhomecat_com"
     ],
     [
       "span__13",
@@ -22306,7 +22306,7 @@ const FACTS = {
     ],
     [
       "span_37",
-      "link_216m_spy_tvs_the_lg_smart_tv_problem_vid"
+      "link_show_hn_homecat_design_your_backyard_off"
     ],
     [
       "span_37",
@@ -22330,15 +22330,15 @@ const FACTS = {
     ],
     [
       "span_38",
-      "link_18_hours_ago"
+      "link_1_hour_ago_1"
     ],
     [
       "span_by_12",
-      "span_177_points"
+      "span_6_points"
     ],
     [
       "span_by_12",
-      "link_treve"
+      "link_dearilos"
     ],
     [
       "span_by_12",
@@ -22354,7 +22354,7 @@ const FACTS = {
     ],
     [
       "span_by_12",
-      "link_552_comments"
+      "link_3_comments"
     ],
     [
       "cell_69",
@@ -22386,7 +22386,7 @@ const FACTS = {
     ],
     [
       "link_28",
-      "span_jefftk_com"
+      "span_youtube_com"
     ],
     [
       "span__14",
@@ -22394,7 +22394,7 @@ const FACTS = {
     ],
     [
       "span_40",
-      "link_whistle_synth"
+      "link_216m_spy_tvs_the_lg_smart_tv_problem_vid"
     ],
     [
       "span_40",
@@ -22418,15 +22418,15 @@ const FACTS = {
     ],
     [
       "span_41",
-      "link_6_hours_ago_1"
+      "link_18_hours_ago"
     ],
     [
       "span_by_13",
-      "span_36_points"
+      "span_203_points"
     ],
     [
       "span_by_13",
-      "link_luu"
+      "link_treve"
     ],
     [
       "span_by_13",
@@ -22442,7 +22442,7 @@ const FACTS = {
     ],
     [
       "span_by_13",
-      "link_11_comments"
+      "link_564_comments"
     ],
     [
       "cell_74",
@@ -22474,7 +22474,7 @@ const FACTS = {
     ],
     [
       "link_30",
-      "span_vllm_ai"
+      "span_techemails_com"
     ],
     [
       "span__15",
@@ -22482,7 +22482,7 @@ const FACTS = {
     ],
     [
       "span_43",
-      "link_speculative_decoding_in_vllm_on_amd_gpus"
+      "link_bill_gates_tries_to_install_moviemaker_2"
     ],
     [
       "span_43",
@@ -22506,15 +22506,15 @@ const FACTS = {
     ],
     [
       "span_44",
-      "link_10_hours_ago_2"
+      "link_4_hours_ago_2"
     ],
     [
       "span_by_14",
-      "span_113_points"
+      "span_221_points"
     ],
     [
       "span_by_14",
-      "link_ankitg12"
+      "link_highfrequency"
     ],
     [
       "span_by_14",
@@ -22530,7 +22530,7 @@ const FACTS = {
     ],
     [
       "span_by_14",
-      "link_40_comments_1"
+      "link_152_comments"
     ],
     [
       "cell_79",
@@ -22562,7 +22562,7 @@ const FACTS = {
     ],
     [
       "link_32",
-      "span_kevinmunger_substack_com"
+      "span_jefftk_com"
     ],
     [
       "span__16",
@@ -22570,7 +22570,7 @@ const FACTS = {
     ],
     [
       "span_46",
-      "link_academia_as_a_d_index_measuring_contest"
+      "link_whistle_synth"
     ],
     [
       "span_46",
@@ -22594,15 +22594,15 @@ const FACTS = {
     ],
     [
       "span_47",
-      "link_2_hours_ago_1"
+      "link_6_hours_ago_2"
     ],
     [
       "span_by_15",
-      "span_12_points"
+      "span_39_points_1"
     ],
     [
       "span_by_15",
-      "link_surprisetalk"
+      "link_luu"
     ],
     [
       "span_by_15",
@@ -22618,7 +22618,7 @@ const FACTS = {
     ],
     [
       "span_by_15",
-      "link_discuss"
+      "link_11_comments_2"
     ],
     [
       "cell_84",
@@ -22650,7 +22650,7 @@ const FACTS = {
     ],
     [
       "link_34",
-      "span_devz_cl"
+      "span_kevinmunger_substack_com"
     ],
     [
       "span__17",
@@ -22658,7 +22658,7 @@ const FACTS = {
     ],
     [
       "span_49",
-      "link_de_brainrot_vacations"
+      "link_academia_as_a_d_index_measuring_contest"
     ],
     [
       "span_49",
@@ -22682,15 +22682,15 @@ const FACTS = {
     ],
     [
       "span_50",
-      "link_6_hours_ago_2"
+      "link_2_hours_ago_1"
     ],
     [
       "span_by_16",
-      "span_428_points"
+      "span_16_points"
     ],
     [
       "span_by_16",
-      "link_danielvz"
+      "link_surprisetalk"
     ],
     [
       "span_by_16",
@@ -22706,7 +22706,7 @@ const FACTS = {
     ],
     [
       "span_by_16",
-      "link_176_comments"
+      "link_discuss"
     ],
     [
       "cell_89",
@@ -22738,7 +22738,7 @@ const FACTS = {
     ],
     [
       "link_36",
-      "span_theregister_com"
+      "span_vllm_ai"
     ],
     [
       "span__18",
@@ -22746,7 +22746,7 @@ const FACTS = {
     ],
     [
       "span_52",
-      "link_smartphone_makers_don_t_bother_to_comply"
+      "link_speculative_decoding_in_vllm_on_amd_gpus"
     ],
     [
       "span_52",
@@ -22770,15 +22770,15 @@ const FACTS = {
     ],
     [
       "span_53",
-      "link_7_hours_ago"
+      "link_10_hours_ago_2"
     ],
     [
       "span_by_17",
-      "span_240_points"
+      "span_117_points"
     ],
     [
       "span_by_17",
-      "link_mdp2021"
+      "link_ankitg12"
     ],
     [
       "span_by_17",
@@ -22794,7 +22794,7 @@ const FACTS = {
     ],
     [
       "span_by_17",
-      "link_132_comments"
+      "link_40_comments"
     ],
     [
       "cell_94",
@@ -22826,7 +22826,7 @@ const FACTS = {
     ],
     [
       "link_38",
-      "span_justinjay_wang"
+      "span_devz_cl"
     ],
     [
       "span__19",
@@ -22834,7 +22834,7 @@ const FACTS = {
     ],
     [
       "span_55",
-      "link_methods_for_random_gradients"
+      "link_de_brainrot_vacations"
     ],
     [
       "span_55",
@@ -22858,15 +22858,15 @@ const FACTS = {
     ],
     [
       "span_56",
-      "link_1_hour_ago_2"
+      "link_6_hours_ago_3"
     ],
     [
       "span_by_18",
-      "span_4_points_1"
+      "span_437_points"
     ],
     [
       "span_by_18",
-      "link_nickswalker"
+      "link_danielvz"
     ],
     [
       "span_by_18",
@@ -22882,7 +22882,7 @@ const FACTS = {
     ],
     [
       "span_by_18",
-      "link_discuss_1"
+      "link_176_comments"
     ],
     [
       "cell_99",
@@ -22914,7 +22914,7 @@ const FACTS = {
     ],
     [
       "link_40",
-      "span_oup_com"
+      "span_theregister_com"
     ],
     [
       "span__20",
@@ -22922,7 +22922,7 @@ const FACTS = {
     ],
     [
       "span_58",
-      "link_splash_free_urinals_2025"
+      "link_smartphone_makers_don_t_bother_to_comply"
     ],
     [
       "span_58",
@@ -22946,15 +22946,15 @@ const FACTS = {
     ],
     [
       "span_59",
-      "link_6_hours_ago_3"
+      "link_8_hours_ago"
     ],
     [
       "span_by_19",
-      "span_198_points"
+      "span_246_points"
     ],
     [
       "span_by_19",
-      "link_u1hcw9nx"
+      "link_mdp2021"
     ],
     [
       "span_by_19",
@@ -22970,7 +22970,7 @@ const FACTS = {
     ],
     [
       "span_by_19",
-      "link_106_comments"
+      "link_136_comments"
     ],
     [
       "cell_104",
@@ -23038,7 +23038,7 @@ const FACTS = {
     ],
     [
       "span_by_20",
-      "span_68_points"
+      "span_70_points"
     ],
     [
       "span_by_20",
@@ -23110,11 +23110,11 @@ const FACTS = {
     ],
     [
       "span_65",
-      "link_18_hours_ago_1"
+      "link_19_hours_ago"
     ],
     [
       "span_by_21",
-      "span_268_points"
+      "span_272_points"
     ],
     [
       "span_by_21",
@@ -23134,7 +23134,7 @@ const FACTS = {
     ],
     [
       "span_by_21",
-      "link_146_comments"
+      "link_147_comments"
     ],
     [
       "cell_114",
@@ -23166,7 +23166,7 @@ const FACTS = {
     ],
     [
       "link_45",
-      "span_austinhenley_com"
+      "span_oup_com"
     ],
     [
       "span__22",
@@ -23174,7 +23174,7 @@ const FACTS = {
     ],
     [
       "span_67",
-      "link_making_a_python_interpreter_in_1024_byte"
+      "link_splash_free_urinals_2025"
     ],
     [
       "span_67",
@@ -23198,15 +23198,15 @@ const FACTS = {
     ],
     [
       "span_68",
-      "link_20_hours_ago"
+      "link_6_hours_ago_4"
     ],
     [
       "span_by_22",
-      "span_302_points"
+      "span_205_points"
     ],
     [
       "span_by_22",
-      "link_azhenley"
+      "link_u1hcw9nx"
     ],
     [
       "span_by_22",
@@ -23222,7 +23222,7 @@ const FACTS = {
     ],
     [
       "span_by_22",
-      "link_101_comments"
+      "link_112_comments"
     ],
     [
       "cell_119",
@@ -23254,7 +23254,7 @@ const FACTS = {
     ],
     [
       "link_47",
-      "span_electrek_co"
+      "span_austinhenley_com"
     ],
     [
       "span__23",
@@ -23262,7 +23262,7 @@ const FACTS = {
     ],
     [
       "span_70",
-      "link_tesla_killing_solar_roof_is_leaving_inst"
+      "link_making_a_python_interpreter_in_1024_byte"
     ],
     [
       "span_70",
@@ -23286,15 +23286,15 @@ const FACTS = {
     ],
     [
       "span_71",
-      "link_24_minutes_ago"
+      "link_20_hours_ago"
     ],
     [
       "span_by_23",
-      "span_7_points"
+      "span_305_points"
     ],
     [
       "span_by_23",
-      "link_voxadam"
+      "link_azhenley"
     ],
     [
       "span_by_23",
@@ -23310,7 +23310,7 @@ const FACTS = {
     ],
     [
       "span_by_23",
-      "link_discuss_2"
+      "link_101_comments"
     ],
     [
       "cell_124",
@@ -23342,7 +23342,7 @@ const FACTS = {
     ],
     [
       "link_49",
-      "span_techaro_lol"
+      "span_github_com_logimaxx"
     ],
     [
       "span__24",
@@ -23350,7 +23350,7 @@ const FACTS = {
     ],
     [
       "span_73",
-      "link_it_took_a_year_to_ship_webassembly_in_an"
+      "link_show_hn_wg_admin_web_ui_for_an_existing_"
     ],
     [
       "span_73",
@@ -23374,15 +23374,15 @@ const FACTS = {
     ],
     [
       "span_74",
-      "link_23_hours_ago"
+      "link_3_hours_ago"
     ],
     [
       "span_by_24",
-      "span_345_points"
+      "span_9_points"
     ],
     [
       "span_by_24",
-      "link_xena"
+      "link_vsergione"
     ],
     [
       "span_by_24",
@@ -23398,7 +23398,7 @@ const FACTS = {
     ],
     [
       "span_by_24",
-      "link_178_comments"
+      "link_2_comments_2"
     ],
     [
       "cell_129",
@@ -23429,8 +23429,20 @@ const FACTS = {
       "center_26"
     ],
     [
+      "link_51",
+      "span_techaro_lol"
+    ],
+    [
+      "span__25",
+      "link_51"
+    ],
+    [
       "span_76",
-      "link_ask_hn_how_do_you_manage_skills_files"
+      "link_it_took_a_year_to_ship_webassembly_in_an"
+    ],
+    [
+      "span_76",
+      "span__25"
     ],
     [
       "cell_132",
@@ -23450,15 +23462,15 @@ const FACTS = {
     ],
     [
       "span_77",
-      "link_20_hours_ago_1"
+      "link_23_hours_ago"
     ],
     [
       "span_by_25",
-      "span_275_points"
+      "span_346_points"
     ],
     [
       "span_by_25",
-      "link_imadtaieber"
+      "link_xena"
     ],
     [
       "span_by_25",
@@ -23474,7 +23486,7 @@ const FACTS = {
     ],
     [
       "span_by_25",
-      "link_250_comments"
+      "link_179_comments"
     ],
     [
       "cell_134",
@@ -23493,32 +23505,20 @@ const FACTS = {
       "span_27"
     ],
     [
-      "link_51",
+      "link_52",
       "div_26"
     ],
     [
       "center_27",
-      "link_51"
+      "link_52"
     ],
     [
       "cell_136",
       "center_27"
     ],
     [
-      "link_52",
-      "span_worksthatwork_com"
-    ],
-    [
-      "span__25",
-      "link_52"
-    ],
-    [
       "span_79",
-      "link_unified_arabic"
-    ],
-    [
-      "span_79",
-      "span__25"
+      "link_ask_hn_how_do_you_manage_skills_files"
     ],
     [
       "cell_137",
@@ -23538,15 +23538,15 @@ const FACTS = {
     ],
     [
       "span_80",
-      "link_13_hours_ago"
+      "link_20_hours_ago_1"
     ],
     [
       "span_by_26",
-      "span_106_points"
+      "span_277_points"
     ],
     [
       "span_by_26",
-      "link_spacebuffer"
+      "link_imadtaieber"
     ],
     [
       "span_by_26",
@@ -23562,7 +23562,7 @@ const FACTS = {
     ],
     [
       "span_by_26",
-      "link_41_comments"
+      "link_251_comments"
     ],
     [
       "cell_139",
@@ -23594,7 +23594,7 @@ const FACTS = {
     ],
     [
       "link_54",
-      "span_github_com_logimaxx"
+      "span_worksthatwork_com"
     ],
     [
       "span__26",
@@ -23602,7 +23602,7 @@ const FACTS = {
     ],
     [
       "span_82",
-      "link_show_hn_wg_admin_web_ui_for_an_existing_"
+      "link_unified_arabic"
     ],
     [
       "span_82",
@@ -23626,15 +23626,15 @@ const FACTS = {
     ],
     [
       "span_83",
-      "link_2_hours_ago_2"
+      "link_13_hours_ago"
     ],
     [
       "span_by_27",
-      "span_5_points"
+      "span_106_points"
     ],
     [
       "span_by_27",
-      "link_vsergione"
+      "link_spacebuffer"
     ],
     [
       "span_by_27",
@@ -23650,7 +23650,7 @@ const FACTS = {
     ],
     [
       "span_by_27",
-      "link_2_comments_1"
+      "link_41_comments"
     ],
     [
       "cell_144",
@@ -23682,7 +23682,7 @@ const FACTS = {
     ],
     [
       "link_56",
-      "span_didac_dev"
+      "span_grapheneos_social"
     ],
     [
       "span__27",
@@ -23690,7 +23690,7 @@ const FACTS = {
     ],
     [
       "span_85",
-      "link_i_connected_my_withings_body_to_home_ass"
+      "link_grapheneos_overhauled_default_apps_and_s"
     ],
     [
       "span_85",
@@ -23714,15 +23714,15 @@ const FACTS = {
     ],
     [
       "span_86",
-      "link_10_hours_ago_3"
+      "link_23_hours_ago_1"
     ],
     [
       "span_by_28",
-      "span_73_points"
+      "span_392_points"
     ],
     [
       "span_by_28",
-      "link_sabatesduran"
+      "link_cider9986"
     ],
     [
       "span_by_28",
@@ -23738,7 +23738,7 @@ const FACTS = {
     ],
     [
       "span_by_28",
-      "link_23_comments"
+      "link_246_comments"
     ],
     [
       "cell_149",
@@ -23770,7 +23770,7 @@ const FACTS = {
     ],
     [
       "link_58",
-      "span_grapheneos_social"
+      "span_didac_dev"
     ],
     [
       "span__28",
@@ -23778,7 +23778,7 @@ const FACTS = {
     ],
     [
       "span_88",
-      "link_grapheneos_overhauled_default_apps_and_s"
+      "link_i_connected_my_withings_body_to_home_ass"
     ],
     [
       "span_88",
@@ -23802,15 +23802,15 @@ const FACTS = {
     ],
     [
       "span_89",
-      "link_23_hours_ago_1"
+      "link_10_hours_ago_3"
     ],
     [
       "span_by_29",
-      "span_389_points"
+      "span_76_points"
     ],
     [
       "span_by_29",
-      "link_cider9986"
+      "link_sabatesduran"
     ],
     [
       "span_by_29",
@@ -23826,7 +23826,7 @@ const FACTS = {
     ],
     [
       "span_by_29",
-      "link_246_comments"
+      "link_24_comments"
     ],
     [
       "cell_154",
@@ -24363,7 +24363,9 @@ test('proloq: page satisfies distilled fact base', async ({ page }) => {
     if (el.name) {
       await expect(loc, el.id + ' accessible name').toHaveAttribute('aria-label', el.name);
     }
-    await expect(loc, el.id + ' visibility').toBeVisible({ visible: el.visible });
+    if (!el.hiddenByOpacity) {
+      await expect(loc, el.id + ' visibility').toBeVisible({ visible: el.visible });
+    }
     if (el.canDisable) {
       if (el.disabled) {
         await expect(loc, el.id + ' disabled').toBeDisabled({ timeout: 5000 });

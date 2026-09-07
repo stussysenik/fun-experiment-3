@@ -31,6 +31,12 @@ export interface CapturedElement {
     disabled: boolean;
     /** Interactive state for elements that control UI visibility/state. */
     state?: ElementState;
+    /**
+     * True when the element is hidden ONLY via opacity:0 (not display:none).
+     * Playwright considers opacity:0 elements as "visible" (they occupy layout),
+     * so we must assert opacity via styles, not toBeVisible.
+     */
+    hiddenByOpacity?: boolean;
 }
 /**
  * Interactive state that must be normalized before assertions.

@@ -1,0 +1,5 @@
+{
+  "framework": "nuxtjs",
+  "buildCommand": "npx tsc -p tsconfig.json && npx nuxt build",
+  "installCommand": "npm install && npx nuxt prepare"
+}

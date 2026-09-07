@@ -29,6 +29,10 @@ export function compileTest(capture, opts = DEFAULTS) {
     // When multiple elements share the same role and have no accessible name,
     // getByRole would match all of them — we use .nth(index) to pick the right one.
     const roleOnlyIndex = computeRoleOnlyIndex(capture.elements);
+    // Precompute positional indices for text-based disambiguation.
+    // When multiple elements share the same text content, getByText would match
+    // all of them — we use .nth(index) to pick the right one.
+    const textIndex = computeTextIndex(capture.elements);
     // Collect elements that need state normalization (interactive controls
     // whose state affects the visibility of other elements).
     const statefulElements = capture.elements.filter((e) => e.state);
@@ -45,7 +49,8 @@ export function compileTest(capture, opts = DEFAULTS) {
     lines.push(`  const map = {`);
     for (const e of capture.elements) {
         const nth = roleOnlyIndex.get(e.id) ?? -1;
-        const expr = locatorExpr(e, nth);
+        const txtNth = textIndex.get(e.id) ?? -1;
+        const expr = locatorExpr(e, nth, txtNth);
         lines.push(`    ${JSON.stringify(e.id)}: ${expr},`);
     }
     lines.push(`  };`);
@@ -63,7 +68,7 @@ export function compileTest(capture, opts = DEFAULTS) {
         lines.push(`  // (no interactive state to normalize)`);
     }
     for (const e of statefulElements) {
-        const locExpr = locatorExpr(e, roleOnlyIndex.get(e.id) ?? -1);
+        const locExpr = locatorExpr(e, roleOnlyIndex.get(e.id) ?? -1, textIndex.get(e.id) ?? -1);
         lines.push(`  const ${e.id}_loc = ${locExpr};`);
         if (e.state?.checked !== undefined) {
             lines.push(`  const ${e.id}_checked = await ${e.id}_loc.isChecked();`);
@@ -115,7 +120,9 @@ export function compileTest(capture, opts = DEFAULTS) {
     lines.push(`    if (el.name) {`);
     lines.push(`      await expect(loc, el.id + ' accessible name').toHaveAttribute('aria-label', el.name);`);
     lines.push(`    }`);
-    lines.push(`    await expect(loc, el.id + ' visibility').toBeVisible({ visible: el.visible });`);
+    lines.push(`    if (!el.hiddenByOpacity) {`);
+    lines.push(`      await expect(loc, el.id + ' visibility').toBeVisible({ visible: el.visible });`);
+    lines.push(`    }`);
     lines.push(`    if (el.canDisable) {`);
     lines.push(`      if (el.disabled) {`);
     lines.push(`        await expect(loc, el.id + ' disabled').toBeDisabled({ timeout: 5000 });`);
@@ -201,6 +208,28 @@ function computeRoleOnlyIndex(elements) {
     }
     return index;
 }
+/**
+ * Compute positional indices for text-based disambiguation.
+ * When multiple elements share the same text content, getByText matches
+ * all of them. We assign each a positional index for .nth().
+ */
+function computeTextIndex(elements) {
+    const index = new Map();
+    const groups = new Map();
+    for (const e of elements) {
+        if (e.text) {
+            const group = groups.get(e.text) ?? [];
+            group.push(e.id);
+            groups.set(e.text, group);
+        }
+    }
+    for (const [, ids] of groups) {
+        for (let i = 0; i < ids.length; i++) {
+            index.set(ids[i], i);
+        }
+    }
+    return index;
+}
 /** Build a robust locator expression for an element.
  *  getByRole with a name matches the accessible name, which for headings,
  *  links, buttons, etc. is their text content — so we pass text as the name
@@ -213,7 +242,7 @@ function computeRoleOnlyIndex(elements) {
  *  Hidden elements (display:none, visibility:hidden) are removed from the
  *  accessibility tree, so getByRole can't resolve them. We fall back to
  *  getByText / CSS locators which work on the DOM regardless of visibility. */
-function locatorExpr(e, nth) {
+function locatorExpr(e, nth, txtNth) {
     const role = e.role && e.role !== "_" ? e.role : null;
     const accessibleName = e.name || e.text;
     // Visible elements: prefer getByRole (semantically robust, matches a11y tree).
@@ -232,6 +261,9 @@ function locatorExpr(e, nth) {
         return `page.locator(${JSON.stringify(selector)})`;
     }
     if (e.text) {
+        if (txtNth >= 0) {
+            return `page.getByText(${JSON.stringify(e.text)}, { exact: true }).nth(${txtNth})`;
+        }
         return `page.getByText(${JSON.stringify(e.text)}, { exact: true })`;
     }
     if (e.visible) {
@@ -273,6 +305,8 @@ function serializeFacts(c) {
                 if (e.state.opacity)
                     out.state.opacity = e.state.opacity;
             }
+            if (e.hiddenByOpacity)
+                out.hiddenByOpacity = true;
             return out;
         }),
         edges: c.edges,

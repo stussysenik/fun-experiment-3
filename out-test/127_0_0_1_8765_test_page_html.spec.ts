@@ -14,17 +14,17 @@ function locatorFor(page, id) {
     "link_contact": page.getByRole("link", { name: "Contact", exact: true }),
     "navigation_main": page.getByRole("navigation", { name: "Main", exact: true }),
     "heading_sign_in": page.getByRole("heading", { name: "Sign In", exact: true }),
-    "label_email_address": page.getByText("Email address", { exact: true }),
+    "label_email_address": page.getByText("Email address", { exact: true }).nth(0),
     "textbox_email_address": page.getByRole("textbox", { name: "Email address", exact: true }),
-    "label_password": page.getByText("Password", { exact: true }),
+    "label_password": page.getByText("Password", { exact: true }).nth(0),
     "textbox_password": page.getByRole("textbox", { name: "Password", exact: true }),
     "button_sign_in": page.getByRole("button", { name: "Sign in", exact: true }),
     "button_cancel": page.getByRole("button", { name: "Cancel", exact: true }),
     "form": page.locator("form").nth(0),
-    "status_signed_in_successfully": page.getByText("Signed in successfully.", { exact: true }),
+    "status_signed_in_successfully": page.getByText("Signed in successfully.", { exact: true }).nth(0),
     "region_sign_in_form": page.getByRole("region", { name: "Sign in form", exact: true }),
     "main": page.getByRole("main").nth(0),
-    "p_2026_acme_corp_all_rights_reserved": page.getByText("© 2026 Acme Corp. All rights reserved.", { exact: true }),
+    "p_2026_acme_corp_all_rights_reserved": page.getByText("© 2026 Acme Corp. All rights reserved.", { exact: true }).nth(0),
     "footer": page.locator("footer").nth(0),
   };
   const loc = map[id];
@@ -613,7 +613,9 @@ test('proloq: page satisfies distilled fact base', async ({ page }) => {
     if (el.name) {
       await expect(loc, el.id + ' accessible name').toHaveAttribute('aria-label', el.name);
     }
-    await expect(loc, el.id + ' visibility').toBeVisible({ visible: el.visible });
+    if (!el.hiddenByOpacity) {
+      await expect(loc, el.id + ' visibility').toBeVisible({ visible: el.visible });
+    }
     if (el.canDisable) {
       if (el.disabled) {
         await expect(loc, el.id + ' disabled').toBeDisabled({ timeout: 5000 });

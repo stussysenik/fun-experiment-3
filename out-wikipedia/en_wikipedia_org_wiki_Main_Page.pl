@@ -21,6 +21,9 @@ el(button_main_menu, input, button).
 name(button_main_menu, 'Main menu').
 visible(button_main_menu, false).
 disabled(button_main_menu, false).
+state(button_main_menu, checked, false).
+state(button_main_menu, hasPopup, true).
+state(button_main_menu, opacity, '0').
 box(button_main_menu, 38, 17, 32, 32).
 style(button_main_menu, 'color', 'rgb(0, 0, 0)').
 style(button_main_menu, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -853,6 +856,7 @@ style(div_4, 'text-align', 'start').
 
 el(div_3, div, _).
 visible(div_3, false).
+state(div_3, opacity, '0').
 box(div_3, 37, 49, 218, 32).
 style(div_3, 'color', 'rgb(32, 33, 34)').
 style(div_3, 'background-color', 'rgb(255, 255, 255)').
@@ -1207,6 +1211,9 @@ el(button_appearance, input, button).
 name(button_appearance, 'Appearance').
 visible(button_appearance, false).
 disabled(button_appearance, false).
+state(button_appearance, checked, false).
+state(button_appearance, hasPopup, true).
+state(button_appearance, opacity, '0').
 box(button_appearance, 0, 0, 0, 0).
 style(button_appearance, 'color', 'rgb(0, 0, 0)').
 style(button_appearance, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -1469,6 +1476,9 @@ el(button_personal_tools, input, button).
 name(button_personal_tools, 'Personal tools').
 visible(button_personal_tools, false).
 disabled(button_personal_tools, false).
+state(button_personal_tools, checked, false).
+state(button_personal_tools, hasPopup, true).
+state(button_personal_tools, opacity, '0').
 box(button_personal_tools, 0, 0, 0, 0).
 style(button_personal_tools, 'color', 'rgb(0, 0, 0)').
 style(button_personal_tools, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -1930,6 +1940,9 @@ el(button_change_language_variant, input, button).
 name(button_change_language_variant, 'Change language variant').
 visible(button_change_language_variant, false).
 disabled(button_change_language_variant, false).
+state(button_change_language_variant, checked, false).
+state(button_change_language_variant, hasPopup, true).
+state(button_change_language_variant, opacity, '0').
 box(button_change_language_variant, 0, 0, 0, 0).
 style(button_change_language_variant, 'color', 'rgb(0, 0, 0)').
 style(button_change_language_variant, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -2208,6 +2221,9 @@ el(button_tools, input, button).
 name(button_tools, 'Tools').
 visible(button_tools, false).
 disabled(button_tools, false).
+state(button_tools, checked, false).
+state(button_tools, hasPopup, true).
+state(button_tools, opacity, '0').
 box(button_tools, 992, 90, 32, 32).
 style(button_tools, 'color', 'rgb(0, 0, 0)').
 style(button_tools, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -4098,6 +4114,7 @@ style(div_34, 'text-align', 'start').
 
 el(div_33, div, _).
 visible(div_33, false).
+state(div_33, opacity, '0').
 box(div_33, 842, 122, 182, 32).
 style(div_33, 'color', 'rgb(32, 33, 34)').
 style(div_33, 'background-color', 'rgb(255, 255, 255)').
@@ -4289,6 +4306,7 @@ style(div_text, 'text-align', 'start').
 el(radio, input, radio).
 visible(radio, false).
 disabled(radio, false).
+state(radio, opacity, '0').
 box(radio, 1056, 214, 20, 20).
 style(radio, 'color', 'rgb(0, 0, 0)').
 style(radio, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -4366,6 +4384,7 @@ style(div_51, 'text-align', 'start').
 el(radio_1, input, radio).
 visible(radio_1, false).
 disabled(radio_1, false).
+state(radio_1, opacity, '0').
 box(radio_1, 1056, 246, 20, 20).
 style(radio_1, 'color', 'rgb(0, 0, 0)').
 style(radio_1, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -4443,6 +4462,7 @@ style(div_52, 'text-align', 'start').
 el(radio_2, input, radio).
 visible(radio_2, false).
 disabled(radio_2, false).
+state(radio_2, opacity, '0').
 box(radio_2, 1056, 278, 20, 20).
 style(radio_2, 'color', 'rgb(0, 0, 0)').
 style(radio_2, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -4642,6 +4662,7 @@ style(div_width, 'text-align', 'start').
 el(radio_3, input, radio).
 visible(radio_3, false).
 disabled(radio_3, false).
+state(radio_3, opacity, '0').
 box(radio_3, 1056, 357, 20, 20).
 style(radio_3, 'color', 'rgb(0, 0, 0)').
 style(radio_3, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -4719,6 +4740,7 @@ style(div_57, 'text-align', 'start').
 el(radio_4, input, radio).
 visible(radio_4, false).
 disabled(radio_4, false).
+state(radio_4, opacity, '0').
 box(radio_4, 1056, 389, 20, 20).
 style(radio_4, 'color', 'rgb(0, 0, 0)').
 style(radio_4, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -4948,6 +4970,7 @@ style(div_color, 'text-align', 'start').
 el(radio_5, input, radio).
 visible(radio_5, false).
 disabled(radio_5, false).
+state(radio_5, opacity, '0').
 box(radio_5, 1056, 468, 20, 20).
 style(radio_5, 'color', 'rgb(0, 0, 0)').
 style(radio_5, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -5025,6 +5048,7 @@ style(div_62, 'text-align', 'start').
 el(radio_6, input, radio).
 visible(radio_6, false).
 disabled(radio_6, false).
+state(radio_6, opacity, '0').
 box(radio_6, 1056, 500, 20, 20).
 style(radio_6, 'color', 'rgb(0, 0, 0)').
 style(radio_6, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -5102,6 +5126,7 @@ style(div_63, 'text-align', 'start').
 el(radio_7, input, radio).
 visible(radio_7, false).
 disabled(radio_7, false).
+state(radio_7, opacity, '0').
 box(radio_7, 1056, 532, 20, 20).
 style(radio_7, 'color', 'rgb(0, 0, 0)').
 style(radio_7, 'background-color', 'rgba(0, 0, 0, 0)').
@@ -17110,6 +17135,9 @@ el(button_349_languages, input, button).
 name(button_349_languages, '349 languages').
 visible(button_349_languages, false).
 disabled(button_349_languages, false).
+state(button_349_languages, checked, false).
+state(button_349_languages, hasPopup, true).
+state(button_349_languages, opacity, '0').
 box(button_349_languages, 852, 3582, 165, 34).
 style(button_349_languages, 'color', 'rgb(0, 0, 0)').
 style(button_349_languages, 'background-color', 'rgba(0, 0, 0, 0)').
