@@ -137,26 +137,6 @@ useHead({ title: 'match — proloq' });
 </script>
 
 <style scoped>
-.hero {
-  padding: 80px 0 60px;
-  border-bottom: 1px solid var(--border);
-}
-.hero h1 {
-  font-size: 48px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  margin-bottom: 16px;
-}
-.hero h1 .dot { color: var(--accent); }
-.hero p {
-  color: var(--muted);
-  font-size: 18px;
-  max-width: 540px;
-}
-
-.section { padding: 60px 0; }
-
 .form-group { margin-bottom: 16px; }
 .form-group label {
   display: block;
@@ -270,11 +250,4 @@ useHead({ title: 'match — proloq' });
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag-red { background: rgba(255, 107, 107, 0.1) !important; color: #ff6b6b !important; }
 .tag-blue { background: rgba(97, 175, 239, 0.1) !important; color: #61afef !important; }
-
-.footer {
-  padding: 40px 0;
-  text-align: center;
-  color: #444;
-  font-size: 13px;
-}
 </style>

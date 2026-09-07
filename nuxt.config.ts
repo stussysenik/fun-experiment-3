@@ -11,15 +11,6 @@ export default defineNuxtConfig({
 
   nitro: {
     preset: "vercel",
-    // Mark playwright as external — it's a native-heavy package that
-    // doesn't bundle well. Vercel's Node runtime has it installed.
-    externals: {
-      inline: ["playwright", "playwright-core"],
-    },
-  },
-
-  build: {
-    transpile: ["playwright", "playwright-core"],
   },
 
   typescript: {
@@ -27,7 +18,8 @@ export default defineNuxtConfig({
   },
 
   vite: {
-    // Don't try to resolve playwright in dev (it's server-only)
+    // Don't try to pre-bundle playwright in dev (it's server-only
+    // and has native deps that don't bundle well)
     optimizeDeps: {
       exclude: ["playwright", "playwright-core"],
     },

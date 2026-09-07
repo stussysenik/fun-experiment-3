@@ -1,12 +1,23 @@
 <template>
   <div class="container">
-    <!-- Hero -->
     <section class="hero">
       <h1>proloq<span class="dot">.</span></h1>
       <p>
         Distill any website into a queryable, verifiable spec. One command.
         Pixel-rigorous tests. No selectors to maintain.
       </p>
+      <div class="hero-links">
+        <a
+          class="btn-gh"
+          href="https://github.com/nikshepsvn/proloq"
+          target="_blank"
+          rel="noopener noreferrer"
+        >★ github</a>
+      </div>
+
+      <div class="demo-section">
+        <img src="/demo-reference.png" alt="proloq distill output: terminal showing spec generation and a reference screenshot of example.com" />
+      </div>
 
       <div class="terminal">
         <div class="terminal-bar">
@@ -29,7 +40,6 @@
       </div>
     </section>
 
-    <!-- Try it -->
     <section class="section">
       <h2>try it</h2>
       <p>Enter a URL. Get its Prolog fact base. No install needed.</p>
@@ -52,7 +62,6 @@
       </div>
     </section>
 
-    <!-- How it works -->
     <section class="section">
       <h2>how it works</h2>
       <p>Three steps. Deterministic. CI-friendly. No AI needed to run.</p>
@@ -95,7 +104,6 @@
       </div>
     </section>
 
-    <!-- The spec -->
     <section class="section">
       <h2>the spec</h2>
       <p>
@@ -116,7 +124,6 @@
       </p>
     </section>
 
-    <!-- Why -->
     <section class="section">
       <h2>why</h2>
       <p>
@@ -136,7 +143,6 @@
       </p>
     </section>
 
-    <!-- CTA -->
     <section class="cta">
       <h2>one command</h2>
       <p>Install. Distill. Verify. That's it.</p>
@@ -155,7 +161,6 @@
       </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
       <p>
         proloq · unix philosophy for UI verification ·
@@ -213,35 +218,48 @@ useHead({
 </script>
 
 <style scoped>
-.hero {
-  padding: 80px 0 60px;
-  border-bottom: 1px solid var(--border);
+.hero-links {
+  margin: 20px 0;
 }
-.hero h1 {
-  font-size: 48px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  margin-bottom: 16px;
+.btn-gh {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
 }
-.hero h1 .dot {
+.btn-gh:hover {
+  border-color: var(--accent);
   color: var(--accent);
+  text-decoration: none;
 }
-.hero p {
-  color: var(--muted);
-  font-size: 18px;
-  max-width: 540px;
+
+.demo-section {
+  margin: 32px 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.demo-section img {
+  width: 100%;
+  display: block;
 }
 
 .terminal {
-  background: #111;
+  background: var(--terminal-bg);
   border: 1px solid var(--border);
   border-radius: 8px;
   margin: 32px 0;
   overflow: hidden;
 }
 .terminal-bar {
-  background: #1a1a1a;
+  background: var(--terminal-bar);
   padding: 10px 16px;
   font-size: 13px;
   color: var(--muted);
@@ -272,24 +290,6 @@ useHead({
 .output { color: var(--muted); white-space: pre-wrap; }
 .pass { color: var(--accent); }
 
-.section {
-  padding: 60px 0;
-  border-bottom: 1px solid var(--border);
-}
-.section h2 {
-  font-size: 24px;
-  font-weight: 600;
-  margin-bottom: 20px;
-  letter-spacing: -0.02em;
-}
-.section p {
-  color: var(--muted);
-  margin-bottom: 16px;
-}
-.section strong {
-  color: var(--fg);
-}
-
 .workflow {
   display: grid;
   gap: 16px;
@@ -300,7 +300,7 @@ useHead({
   gap: 16px;
   align-items: flex-start;
   padding: 16px;
-  background: #111;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 6px;
 }
@@ -322,7 +322,7 @@ useHead({
 }
 
 .spec-preview {
-  background: #111;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 20px;
@@ -334,7 +334,7 @@ useHead({
 }
 .spec-preview pre {
   white-space: pre;
-  color: #e5c07b;
+  color: var(--spec-color);
 }
 
 .distill-form {
@@ -344,7 +344,7 @@ useHead({
 }
 .distill-form input {
   flex: 1;
-  background: #111;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   color: var(--fg);
   padding: 12px 16px;
@@ -374,7 +374,7 @@ useHead({
 .result {
   margin-top: 24px;
   padding: 20px;
-  background: #111;
+  background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: 8px;
   font-size: 13px;
@@ -385,9 +385,10 @@ useHead({
 .result pre {
   white-space: pre-wrap;
   word-break: break-word;
-  color: #e5c07b;
+  color: var(--spec-color);
 }
-.result .err { color: #ff6b6b; }
+.result .err { color: var(--error-color);
+}
 
 .cta {
   padding: 60px 0;
@@ -425,12 +426,5 @@ useHead({
 }
 .install-alt {
   background: transparent;
-}
-
-.footer {
-  padding: 40px 0;
-  text-align: center;
-  color: #444;
-  font-size: 13px;
 }
 </style>
